@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-18",
+  "generated": "2026-11-22",
   "meta": {
     "feed": "sofistock",
     "title": "SoFi Stock Digest",
@@ -20,6 +20,176 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-11-22",
+      "title": "SoFi stock digest",
+      "intro_html": "<p>The sub spent the week watching the stock fall. It closed at $12.48 on 20 November, down 7.76% on the day, and the chats called it a new 52-week low. No post says why, and several members say outright that SoFi is trading with the market rather than on news. The only filings since the last entry are two more Form 4s showing shares withheld for tax on vesting, not trades. No story qualified for Must know: there were no results, guidance changes or company announcements in the window, and the price drop has no company event behind it.</p>",
+      "sections": [
+        {
+          "heading": "Fundamentals and valuation",
+          "category": "valuation",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>The stock closed at $12.48 on 20 November, down 1.05 (7.76%) from $13.53.</strong>",
+              "html": "<p><strong>The stock closed at $12.48 on 20 November, down 1.05 (7.76%) from $13.53.</strong> In the <a href=\"https://www.reddit.com/r/sofistock/comments/1y03xcm/\" target=\"_blank\" rel=\"noopener noreferrer\">19 November chat</a> members wrote &quot;New 52 week low&quot; and that SoFi &quot;seems to be trading with low volume most days and then it just goes down with the broader market despite not having any headlines&quot;. In the <a href=\"https://www.reddit.com/r/sofistock/comments/1y0xsud/\" target=\"_blank\" rel=\"noopener noreferrer\">20 November chat</a> one member computed a price-to-tangible-book of 1.76x and another wrote that a further fall to 1.5x tangible book &quot;would be wild&quot;. The 52-week-low claim and the book-value figures were not checked.</p>",
+              "text": "The stock closed at $12.48 on 20 November, down 1.05 (7.76%) from $13.53. In the 19 November chat members wrote \"New 52 week low\" and that SoFi \"seems to be trading with low volume most days and then it just goes down with the broader market despite not having any headlines\". In the 20 November chat one member computed a price-to-tangible-book of 1.76x and another wrote that a further fall to 1.5x tangible book \"would be wild\". The 52-week-low claim and the book-value figures were not checked. the close is Verified against stockanalysis.com's SOFI quote as of the 20 November close; the other figures are Single source, as posted",
+              "status": "verified",
+              "status_html": "<p>the close is <strong>Verified</strong> against <a href=\"https://stockanalysis.com/stocks/sofi/\" target=\"_blank\" rel=\"noopener noreferrer\">stockanalysis.com's SOFI quote</a> as of the 20 November close; the other figures are Single source, as posted</p>",
+              "updated": null,
+              "sources": [
+                "r/sofistock",
+                "stockanalysis.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>One member's thesis for 2027 rests on a Fed pause, and it repeats that Noto bought &quot;several times&quot; at about $17.50.</strong>",
+              "html": "<p><strong>One member's thesis for 2027 rests on a Fed pause, and it repeats that Noto bought &quot;several times&quot; at about $17.50.</strong> The <a href=\"https://www.reddit.com/r/sofistock/comments/1y0xsud/\" target=\"_blank\" rel=\"noopener noreferrer\">20 November chat comment</a> says SoFi's 2027 EPS growth &quot;as per Noto&quot; is &quot;0.6 to 0.9&quot; and that a pause in hikes would help. The $0.60 to $0.90 matches the 61-cent 2026 and 90-cent 2027 guidance in the tracker. The $17.50 average was not checked; his open-market purchases are five in 2026 (see the tracker), and the sub's earlier &quot;keeps buying&quot; claim was already checked.</p>",
+              "text": "One member's thesis for 2027 rests on a Fed pause, and it repeats that Noto bought \"several times\" at about $17.50. The 20 November chat comment says SoFi's 2027 EPS growth \"as per Noto\" is \"0.6 to 0.9\" and that a pause in hikes would help. The $0.60 to $0.90 matches the 61-cent 2026 and 90-cent 2027 guidance in the tracker. The $17.50 average was not checked; his open-market purchases are five in 2026 (see the tracker), and the sub's earlier \"keeps buying\" claim was already checked. Single source · the thesis is one member's argument; the guidance figures are Verified in the tracker",
+              "status": "single-source",
+              "status_html": "<p>Single source · the thesis is one member's argument; the guidance figures are <strong>Verified</strong> in the tracker</p>",
+              "updated": null,
+              "sources": [
+                "r/sofistock"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>The mood is capitulation, with a split between long-term holders and people calling a bottom.</strong>",
+              "html": "<p><strong>The mood is capitulation, with a split between long-term holders and people calling a bottom.</strong> The <a href=\"https://www.reddit.com/r/sofistock/comments/1y0xsud/\" target=\"_blank\" rel=\"noopener noreferrer\">20 November chat</a> has &quot;Not gonna lie I'm getting worried&quot; and &quot;Dropped to my cost average&quot;, and a member who held for five years says they are &quot;back to negative&quot;. Another notes SoFi's price had last been at this level in June 2025, citing an AI tool. A <a href=\"https://www.reddit.com/r/sofistock/comments/1y0nffq/not_my_first_rodeo/\" target=\"_blank\" rel=\"noopener noreferrer\">post titled &quot;Not my first Rodeo&quot;</a> (82 points) argues it is noise and says the author would buy at single digits; top replies include &quot;SoFi at this prices is basically free money in 2-3 years&quot; and &quot;Even for sofi this is embarrassing and low&quot;. A <a href=\"https://www.reddit.com/r/sofistock/comments/1y0hwwq/_/\" target=\"_blank\" rel=\"noopener noreferrer\">picture post</a> (120 points, no body) drew &quot;SoFi is performing very well and its stock price is simply being dragged down by the overall market&quot; and &quot;Sofi is affected by every single bad news and none of the good&quot;.</p>",
+              "text": "The mood is capitulation, with a split between long-term holders and people calling a bottom. The 20 November chat has \"Not gonna lie I'm getting worried\" and \"Dropped to my cost average\", and a member who held for five years says they are \"back to negative\". Another notes SoFi's price had last been at this level in June 2025, citing an AI tool. A post titled \"Not my first Rodeo\" (82 points) argues it is noise and says the author would buy at single digits; top replies include \"SoFi at this prices is basically free money in 2-3 years\" and \"Even for sofi this is embarrassing and low\". A picture post (120 points, no body) drew \"SoFi is performing very well and its stock price is simply being dragged down by the overall market\" and \"Sofi is affected by every single bad news and none of the good\".",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [
+                "r/sofistock"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>The blame goes to rates and the wider market.</strong>",
+              "html": "<p><strong>The blame goes to rates and the wider market.</strong> One reply in &quot;Not my first Rodeo&quot; says the price is &quot;entirely because of inflation and rising interest rates&quot; and compares it to 2022. Others in the 19 November chat blame AI stocks and the Anthropic IPO. None of this was checked.</p>",
+              "text": "The blame goes to rates and the wider market. One reply in \"Not my first Rodeo\" says the price is \"entirely because of inflation and rising interest rates\" and compares it to 2022. Others in the 19 November chat blame AI stocks and the Anthropic IPO. None of this was checked.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>The 21–22 November weekend chat is quieter.</strong>",
+              "html": "<p><strong>The 21–22 November weekend chat is quieter.</strong> A member hopes falling oil and bond yields lead to &quot;a rate hike pause early in 2027&quot;. That is an opinion, not a forecast. The countdown comment reads &quot;67 days until Q4 earnings&quot; on 21 November. SoFi has still not announced the date.</p>",
+              "text": "The 21–22 November weekend chat is quieter. A member hopes falling oil and bond yields lead to \"a rate hike pause early in 2027\". That is an opinion, not a forecast. The countdown comment reads \"67 days until Q4 earnings\" on 21 November. SoFi has still not announced the date.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Unverified, and worth watching",
+          "category": "unverified",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A member says &quot;the big banks getting hacked&quot; may drive members to SoFi.</strong>",
+              "html": "<p><strong>A member says &quot;the big banks getting hacked&quot; may drive members to SoFi.</strong> The <a href=\"https://www.reddit.com/r/sofistock/comments/1y0xsud/\" target=\"_blank\" rel=\"noopener noreferrer\">20 November chat</a> gives no source, and none was found in the sub's posts. Not looked up beyond that.</p>",
+              "text": "A member says \"the big banks getting hacked\" may drive members to SoFi. The 20 November chat gives no source, and none was found in the sub's posts. Not looked up beyond that. Unconfirmed · only the thread was checked",
+              "status": "unconfirmed",
+              "status_html": "<p><strong>Unconfirmed</strong> · only the thread was checked</p>",
+              "updated": null,
+              "sources": [
+                "r/sofistock"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> sofistock (8 hot posts; the 19 and 20 November chats, the 21–22 November weekend chat, &quot;Not my first Rodeo&quot;, the picture post and the SoF…",
+              "html": "<p><strong>Read:</strong> sofistock (8 hot posts; the 19 and 20 November chats, the 21–22 November weekend chat, &quot;Not my first Rodeo&quot;, the picture post and the SoFi Coach link post were fetched). The 16–18 November chats and older posts were covered in the last entry. The SoFi Coach link post has two replies and no body, so it was not written up. <strong>Sources checked:</strong> SoFi's SEC filings, through the <a href=\"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001818874&amp;type=&amp;dateb=&amp;owner=include&amp;count=40\" target=\"_blank\" rel=\"noopener noreferrer\">EDGAR browse page</a>. SoFi's investor news page returned an empty &quot;Loading&quot; template, so <a href=\"https://stockanalysis.com/stocks/sofi/\" target=\"_blank\" rel=\"noopener noreferrer\">stockanalysis.com's SOFI page</a> was used in its place.</p>",
+              "text": "Read: sofistock (8 hot posts; the 19 and 20 November chats, the 21–22 November weekend chat, \"Not my first Rodeo\", the picture post and the SoFi Coach link post were fetched). The 16–18 November chats and older posts were covered in the last entry. The SoFi Coach link post has two replies and no body, so it was not written up. Sources checked: SoFi's SEC filings, through the EDGAR browse page . SoFi's investor news page returned an empty \"Loading\" template, so stockanalysis.com's SOFI page was used in its place.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [
+                "SEC filing",
+                "stockanalysis.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong> two Form 4s filed 18 November, both code F, shares withheld for tax when RSUs vested on 17 November, at $14.431 a share: 26,823 shares fo…",
+              "html": "<p><strong>Announced, not discussed:</strong> two Form 4s filed 18 November, both code F, shares withheld for tax when RSUs vested on 17 November, at $14.431 a share: 26,823 shares for Chief Risk Officer Arun Pinto and 25,870 for EVP Eric Schuppenhauer. Neither is an open-market trade. (<a href=\"https://www.sec.gov/Archives/edgar/data/1818874/000201213526000027/\" target=\"_blank\" rel=\"noopener noreferrer\">Pinto</a>, <a href=\"https://www.sec.gov/Archives/edgar/data/1818874/000203485726000018/\" target=\"_blank\" rel=\"noopener noreferrer\">Schuppenhauer</a>) Nothing else was filed after 18 November.</p>",
+              "text": "Announced, not discussed: two Form 4s filed 18 November, both code F, shares withheld for tax when RSUs vested on 17 November, at $14.431 a share: 26,823 shares for Chief Risk Officer Arun Pinto and 25,870 for EVP Eric Schuppenhauer. Neither is an open-market trade. ( Pinto , Schuppenhauer ) Nothing else was filed after 18 November. Verified against the Form 4 filings on EDGAR",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against the Form 4 filings on EDGAR</p>",
+              "updated": null,
+              "sources": [
+                "SEC filing"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Also set aside:</strong> a SoFi study on crypto and household finances (Business Wire, about 19 November, per stockanalysis.com&#x27;s listing) and a headline that Ant…",
+              "html": "<p><strong>Also set aside:</strong> a SoFi study on crypto and household finances (Business Wire, about 19 November, per stockanalysis.com's listing) and a headline that Anthropic IPO buyers who sell within 15 to 30 days may be shut out of future IPOs at Fidelity, Robinhood and SoFi. Neither is a company event that affects results, and neither was read beyond the headline.</p>",
+              "text": "Also set aside: a SoFi study on crypto and household finances (Business Wire, about 19 November, per stockanalysis.com's listing) and a headline that Anthropic IPO buyers who sell within 15 to 30 days may be shut out of future IPOs at Fidelity, Robinhood and SoFi. Neither is a company event that affects results, and neither was read beyond the headline.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> none; the scan flagged no unfamiliar recurring terms this run.",
+              "html": "<p><strong>Flagged terms set aside:</strong> none; the scan flagged no unfamiliar recurring terms this run.</p>",
+              "text": "Flagged terms set aside: none; the scan flagged no unfamiliar recurring terms this run.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "Hot lists could not cover 2026-11-18 to 2026-11-22 fully; the hot list held posts from 17 to 22 November, and the official sources were checked for that window.",
+              "html": "<p>Hot lists could not cover 2026-11-18 to 2026-11-22 fully; the hot list held posts from 17 to 22 November, and the official sources were checked for that window.</p>",
+              "text": "Hot lists could not cover 2026-11-18 to 2026-11-22 fully; the hot list held posts from 17 to 22 November, and the official sources were checked for that window.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-18",
       "title": "SoFi stock digest",
@@ -2611,8 +2781,8 @@
         },
         {
           "headline": "<strong>&quot;Noto keeps buying.&quot;</strong> The sub, and outside posters, cite CEO Anthony Noto&#x27;s purchases as a vote of confidence.",
-          "html": "<p><strong>&quot;Noto keeps buying.&quot;</strong> The sub, and outside posters, cite CEO Anthony Noto's purchases as a vote of confidence. His 2026 open-market purchases were 56,000 shares on 2 March, 28,900 on 17 March, 15,878 on 8 May, 15,545 on 11 May and 13,888 on 16 June. Since then his Form 4s show only RSU vesting and shares withheld for tax, as of 18 November 2026. Recheck his record whenever the claim comes up.</p>",
-          "text": "\"Noto keeps buying.\" The sub, and outside posters, cite CEO Anthony Noto's purchases as a vote of confidence. His 2026 open-market purchases were 56,000 shares on 2 March, 28,900 on 17 March, 15,878 on 8 May, 15,545 on 11 May and 13,888 on 16 June. Since then his Form 4s show only RSU vesting and shares withheld for tax, as of 18 November 2026. Recheck his record whenever the claim comes up. Verified against Noto's EDGAR insider transaction page · 2026-11-18",
+          "html": "<p><strong>&quot;Noto keeps buying.&quot;</strong> The sub, and outside posters, cite CEO Anthony Noto's purchases as a vote of confidence. His 2026 open-market purchases were 56,000 shares on 2 March, 28,900 on 17 March, 15,878 on 8 May, 15,545 on 11 May and 13,888 on 16 June. Since then his Form 4s show only RSU vesting and shares withheld for tax, as of 22 November 2026 (the two 18 November Form 4s are code F, tax withholding). Recheck his record whenever the claim comes up.</p>",
+          "text": "\"Noto keeps buying.\" The sub, and outside posters, cite CEO Anthony Noto's purchases as a vote of confidence. His 2026 open-market purchases were 56,000 shares on 2 March, 28,900 on 17 March, 15,878 on 8 May, 15,545 on 11 May and 13,888 on 16 June. Since then his Form 4s show only RSU vesting and shares withheld for tax, as of 22 November 2026 (the two 18 November Form 4s are code F, tax withholding). Recheck his record whenever the claim comes up. Verified against Noto's EDGAR insider transaction page · 2026-11-18",
           "status": "verified",
           "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.sec.gov/cgi-bin/own-disp?action=getowner&amp;CIK=0001613438\" target=\"_blank\" rel=\"noopener noreferrer\">Noto's EDGAR insider transaction page</a> · 2026-11-18</p>",
           "updated": "2026-11-18",
