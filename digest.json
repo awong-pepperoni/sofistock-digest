@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-22",
+  "generated": "2026-11-26",
   "meta": {
     "feed": "sofistock",
     "title": "SoFi Stock Digest",
@@ -20,6 +20,181 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-11-26",
+      "title": "SoFi stock digest",
+      "intro_html": "<p>The sub spent four more days on the sell-off, now with an intraday low near $12 on 25 November and a 10% swing the same day. As in the last entry, members blame the wider market and manipulation, not company news. The only new filing is one Form 4 showing a 10b5-1 sale by an executive. The one new discussion post worries about a proposed 10% credit card rate cap. No story qualified for Must know: there were no results, guidance changes or company announcements in the window.</p>",
+      "sections": [
+        {
+          "heading": "Fundamentals and valuation",
+          "category": "valuation",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>SOFI closed at $13.07 on 25 November, up 1.63% from $12.86, after trading between $11.95 and $13.19 that day.</strong>",
+              "html": "<p><strong>SOFI closed at $13.07 on 25 November, up 1.63% from $12.86, after trading between $11.95 and $13.19 that day.</strong> In the <a href=\"https://www.reddit.com/r/sofistock/comments/1y51rvn/\" target=\"_blank\" rel=\"noopener noreferrer\">25 November chat</a> one member wrote &quot;2000 shares at $12.08 this morning…never thought we'd see $12 again&quot;, another &quot;10% swing is crazy&quot;, and one that &quot;if share price stays above 12 by January we should be more than happy&quot;. In the <a href=\"https://www.reddit.com/r/sofistock/comments/1y47kqy/\" target=\"_blank\" rel=\"noopener noreferrer\">24 November chat</a> a member asked whether SoFi would ever trade &quot;below book value&quot; and another wrote &quot;it seems like we're headed to $10&quot;. Those are opinions, not forecasts. On 23 November one member noted the stock was &quot;about $1 per share lower than we were before the earnings report&quot; and &quot;closed around $14.50 the day before earnings&quot;; that was not checked.</p>",
+              "text": "SOFI closed at $13.07 on 25 November, up 1.63% from $12.86, after trading between $11.95 and $13.19 that day. In the 25 November chat one member wrote \"2000 shares at $12.08 this morning…never thought we'd see $12 again\", another \"10% swing is crazy\", and one that \"if share price stays above 12 by January we should be more than happy\". In the 24 November chat a member asked whether SoFi would ever trade \"below book value\" and another wrote \"it seems like we're headed to $10\". Those are opinions, not forecasts. On 23 November one member noted the stock was \"about $1 per share lower than we were before the earnings report\" and \"closed around $14.50 the day before earnings\"; that was not checked. the 25 November close, range and previous close are Verified against stockanalysis.com's SOFI quote as of the 25 November close; the chat figures are Single source, as posted",
+              "status": "verified",
+              "status_html": "<p>the 25 November close, range and previous close are <strong>Verified</strong> against <a href=\"https://stockanalysis.com/stocks/sofi/\" target=\"_blank\" rel=\"noopener noreferrer\">stockanalysis.com's SOFI quote</a> as of the 25 November close; the chat figures are Single source, as posted</p>",
+              "updated": null,
+              "sources": [
+                "r/sofistock",
+                "stockanalysis.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A member says short interest &quot;dropped as of 11/13&quot; to &quot;just 16% short&quot;.</strong>",
+              "html": "<p><strong>A member says short interest &quot;dropped as of 11/13&quot; to &quot;just 16% short&quot;.</strong> The <a href=\"https://www.reddit.com/r/sofistock/comments/1y51rvn/\" target=\"_blank\" rel=\"noopener noreferrer\">25 November chat</a> comment infers that shorts were &quot;net buyers on the first few days of this selloff&quot;. No source was given and none was looked up.</p>",
+              "text": "A member says short interest \"dropped as of 11/13\" to \"just 16% short\". The 25 November chat comment infers that shorts were \"net buyers on the first few days of this selloff\". No source was given and none was looked up. Single source · figures are as posted; not independently checked",
+              "status": "single-source",
+              "status_html": "<p>Single source · figures are as posted; not independently checked</p>",
+              "updated": null,
+              "sources": [
+                "r/sofistock"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Members blame the market, not the company, and the manipulation reading keeps recurring.</strong>",
+              "html": "<p><strong>Members blame the market, not the company, and the manipulation reading keeps recurring.</strong> The <a href=\"https://www.reddit.com/r/sofistock/comments/1y3cn6t/\" target=\"_blank\" rel=\"noopener noreferrer\">23 November chat</a> has &quot;Convince me that this isn't the biggest market manipulation ever&quot; and a member saying the stock &quot;always sells off harder and recovers less&quot; than the market. A reply in the <a href=\"https://www.reddit.com/r/sofistock/comments/1y47kqy/\" target=\"_blank\" rel=\"noopener noreferrer\">24 November chat</a> says &quot;SoFi feels pegged with Chip stocks. Even PayPal is green today yet down we go with AMD and NVDa&quot;, and another says there was &quot;No change to the company but it being punish dramatically&quot;. The Tracker already holds the manipulation claim as Unconfirmed; nobody supplied data this run either.</p>",
+              "text": "Members blame the market, not the company, and the manipulation reading keeps recurring. The 23 November chat has \"Convince me that this isn't the biggest market manipulation ever\" and a member saying the stock \"always sells off harder and recovers less\" than the market. A reply in the 24 November chat says \"SoFi feels pegged with Chip stocks. Even PayPal is green today yet down we go with AMD and NVDa\", and another says there was \"No change to the company but it being punish dramatically\". The Tracker already holds the manipulation claim as Unconfirmed; nobody supplied data this run either.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [
+                "r/sofistock"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>The &quot;HODL tight&quot; post (61 points, 12 comments) is a picture post with no body.</strong>",
+              "html": "<p><strong>The &quot;HODL tight&quot; post (61 points, 12 comments) is a picture post with no body.</strong> Replies are holding and dollar-cost-averaging declarations plus &quot;Take it to the single digits and I will buy (more)&quot;. It adds no information about the company.</p>",
+              "text": "The \"HODL tight\" post (61 points, 12 comments) is a picture post with no body. Replies are holding and dollar-cost-averaging declarations plus \"Take it to the single digits and I will buy (more)\". It adds no information about the company.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>The countdown comment reads &quot;62 days until Q4 earnings&quot; on 26 November.</strong>",
+              "html": "<p><strong>The countdown comment reads &quot;62 days until Q4 earnings&quot; on 26 November.</strong> SoFi has still not announced the date.</p>",
+              "text": "The countdown comment reads \"62 days until Q4 earnings\" on 26 November. SoFi has still not announced the date.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Unverified, and worth watching",
+          "category": "unverified",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A <a href=\"https://www.reddit.com/r/sofistock/comments/1y4bedr/worried_about_the_credit_card_cap_at_10/\" target=\"_blank\" rel=\"noopener noreferrer\">post</a> (0 points, 14 comments) says Trump &quot;is willing to work on a [bill] that's bipartisan for a credit card cap on interest rates for 10%&quot; and calls it a risk to SoFi's personal loans.</strong>",
+              "html": "<p><strong>A <a href=\"https://www.reddit.com/r/sofistock/comments/1y4bedr/worried_about_the_credit_card_cap_at_10/\" target=\"_blank\" rel=\"noopener noreferrer\">post</a> (0 points, 14 comments) says Trump &quot;is willing to work on a [bill] that's bipartisan for a credit card cap on interest rates for 10%&quot; and calls it a risk to SoFi's personal loans.</strong> Replies mostly say it will not pass: one says credit cards are &quot;not a substantial part of their business&quot; and that Capital One and Discover would be hurt more, another links a Fox Business report that Jamie Dimon called such a cap an &quot;economic disaster&quot;. A search found <a href=\"https://www.sanders.senate.gov/press-releases/news-sanders-hawley-introduce-bill-capping-credit-card-interest-rates-at-10\" target=\"_blank\" rel=\"noopener noreferrer\">a Sanders–Hawley bill, S. 381, that would cap rates at 10% for five years</a>, introduced in February 2025, and a <a href=\"https://politifact.com/?p=387457\" target=\"_blank\" rel=\"noopener noreferrer\">July 2025 PolitiFact review</a> saying such bills have failed to advance. No November 2026 news of a new push was found, so the post's claim about a current effort is not confirmed. Whether the cap would reach SoFi's loans was not checked.</p>",
+              "text": "A post (0 points, 14 comments) says Trump \"is willing to work on a [bill] that's bipartisan for a credit card cap on interest rates for 10%\" and calls it a risk to SoFi's personal loans. Replies mostly say it will not pass: one says credit cards are \"not a substantial part of their business\" and that Capital One and Discover would be hurt more, another links a Fox Business report that Jamie Dimon called such a cap an \"economic disaster\". A search found a Sanders–Hawley bill, S. 381, that would cap rates at 10% for five years , introduced in February 2025, and a July 2025 PolitiFact review saying such bills have failed to advance. No November 2026 news of a new push was found, so the post's claim about a current effort is not confirmed. Whether the cap would reach SoFi's loans was not checked. Unconfirmed · searched the web; only the 2025 bill and March 2026 coverage turned up, not the poster's claim",
+              "status": "unconfirmed",
+              "status_html": "<p><strong>Unconfirmed</strong> · searched the web; only the 2025 bill and March 2026 coverage turned up, not the poster's claim</p>",
+              "updated": null,
+              "sources": [
+                "r/sofistock",
+                "sanders.senate.gov",
+                "politifact.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A member's <a href=\"https://www.reddit.com/r/sofistock/comments/1y51rvn/\" target=\"_blank\" rel=\"noopener noreferrer\">25 November comment</a> says SoFi's stadium naming deal is &quot;$625 million&quot; over 20 years and that its unaided brand awareness reached &quot;a record 10.0% in 2026&quot;.</strong>",
+              "html": "<p><strong>A member's <a href=\"https://www.reddit.com/r/sofistock/comments/1y51rvn/\" target=\"_blank\" rel=\"noopener noreferrer\">25 November comment</a> says SoFi's stadium naming deal is &quot;$625 million&quot; over 20 years and that its unaided brand awareness reached &quot;a record 10.0% in 2026&quot;.</strong> It reads like generated text and gives no source. Not looked up.</p>",
+              "text": "A member's 25 November comment says SoFi's stadium naming deal is \"$625 million\" over 20 years and that its unaided brand awareness reached \"a record 10.0% in 2026\". It reads like generated text and gives no source. Not looked up. Unconfirmed · only the thread was checked",
+              "status": "unconfirmed",
+              "status_html": "<p><strong>Unconfirmed</strong> · only the thread was checked</p>",
+              "updated": null,
+              "sources": [
+                "r/sofistock"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> sofistock (25 hot posts; the 23, 24, 25 and 26 November chats, &quot;HODL tight&quot; and the credit card cap post were fetched).",
+              "html": "<p><strong>Read:</strong> sofistock (25 hot posts; the 23, 24, 25 and 26 November chats, &quot;HODL tight&quot; and the credit card cap post were fetched). The 9–22 November chats and older posts were covered in earlier entries. The <a href=\"https://www.reddit.com/r/sofistock/comments/1xtws1t/\" target=\"_blank\" rel=\"noopener noreferrer\">BitGo and SoFiUSD on Monad post</a> and the ARK post were already covered or are older, and the SoFi Coach link post has no body. The 26 November chat was nearly empty at fetch time and holds only holiday greetings. <strong>Sources checked:</strong> SoFi's SEC filings, through the <a href=\"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001818874&amp;type=&amp;dateb=&amp;owner=include&amp;count=40\" target=\"_blank\" rel=\"noopener noreferrer\">EDGAR browse page</a>, read with WebFetch because curl needed an approval an unattended run cannot give. SoFi's investor news page returned an empty &quot;Loading&quot; template again, so <a href=\"https://stockanalysis.com/stocks/sofi/\" target=\"_blank\" rel=\"noopener noreferrer\">stockanalysis.com's SOFI page</a> was used in its place; its newest headline dates from about 19 November.</p>",
+              "text": "Read: sofistock (25 hot posts; the 23, 24, 25 and 26 November chats, \"HODL tight\" and the credit card cap post were fetched). The 9–22 November chats and older posts were covered in earlier entries. The BitGo and SoFiUSD on Monad post and the ARK post were already covered or are older, and the SoFi Coach link post has no body. The 26 November chat was nearly empty at fetch time and holds only holiday greetings. Sources checked: SoFi's SEC filings, through the EDGAR browse page , read with WebFetch because curl needed an approval an unattended run cannot give. SoFi's investor news page returned an empty \"Loading\" template again, so stockanalysis.com's SOFI page was used in its place; its newest headline dates from about 19 November.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [
+                "r/sofistock",
+                "SEC filing",
+                "stockanalysis.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong> one Form 4 filed 23 November by EVP Kelli Keough: an open-market sale of 10,512 shares at a weighted average of $12.834 on 20 November, m…",
+              "html": "<p><strong>Announced, not discussed:</strong> one Form 4 filed 23 November by EVP Kelli Keough: an open-market sale of 10,512 shares at a weighted average of $12.834 on 20 November, made under a Rule 10b5-1 plan adopted 30 July 2025, leaving 387,358 shares. (<a href=\"https://www.sec.gov/Archives/edgar/data/1818874/000203245826000032/0002032458-26-000032-index.htm\" target=\"_blank\" rel=\"noopener noreferrer\">filing</a>) No other filing appears after the 18 November Form 4s.</p>",
+              "text": "Announced, not discussed: one Form 4 filed 23 November by EVP Kelli Keough: an open-market sale of 10,512 shares at a weighted average of $12.834 on 20 November, made under a Rule 10b5-1 plan adopted 30 July 2025, leaving 387,358 shares. ( filing ) No other filing appears after the 18 November Form 4s. Verified against the Form 4 on EDGAR, as read by a fetch agent from the filing index and XML",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against the Form 4 on EDGAR, as read by a fetch agent from the filing index and XML</p>",
+              "updated": null,
+              "sources": [
+                "SEC filing"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> none; the scan flagged no unfamiliar recurring terms this run.",
+              "html": "<p><strong>Flagged terms set aside:</strong> none; the scan flagged no unfamiliar recurring terms this run.</p>",
+              "text": "Flagged terms set aside: none; the scan flagged no unfamiliar recurring terms this run.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "Hot lists could not cover 2026-11-22 to 2026-11-26 fully; the hot list held posts from 9 to 26 November, and the official sources were checked for that window.",
+              "html": "<p>Hot lists could not cover 2026-11-22 to 2026-11-26 fully; the hot list held posts from 9 to 26 November, and the official sources were checked for that window.</p>",
+              "text": "Hot lists could not cover 2026-11-22 to 2026-11-26 fully; the hot list held posts from 9 to 26 November, and the official sources were checked for that window.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-22",
       "title": "SoFi stock digest",
@@ -2781,8 +2956,8 @@
         },
         {
           "headline": "<strong>&quot;Noto keeps buying.&quot;</strong> The sub, and outside posters, cite CEO Anthony Noto&#x27;s purchases as a vote of confidence.",
-          "html": "<p><strong>&quot;Noto keeps buying.&quot;</strong> The sub, and outside posters, cite CEO Anthony Noto's purchases as a vote of confidence. His 2026 open-market purchases were 56,000 shares on 2 March, 28,900 on 17 March, 15,878 on 8 May, 15,545 on 11 May and 13,888 on 16 June. Since then his Form 4s show only RSU vesting and shares withheld for tax, as of 22 November 2026 (the two 18 November Form 4s are code F, tax withholding). Recheck his record whenever the claim comes up.</p>",
-          "text": "\"Noto keeps buying.\" The sub, and outside posters, cite CEO Anthony Noto's purchases as a vote of confidence. His 2026 open-market purchases were 56,000 shares on 2 March, 28,900 on 17 March, 15,878 on 8 May, 15,545 on 11 May and 13,888 on 16 June. Since then his Form 4s show only RSU vesting and shares withheld for tax, as of 22 November 2026 (the two 18 November Form 4s are code F, tax withholding). Recheck his record whenever the claim comes up. Verified against Noto's EDGAR insider transaction page · 2026-11-18",
+          "html": "<p><strong>&quot;Noto keeps buying.&quot;</strong> The sub, and outside posters, cite CEO Anthony Noto's purchases as a vote of confidence. His 2026 open-market purchases were 56,000 shares on 2 March, 28,900 on 17 March, 15,878 on 8 May, 15,545 on 11 May and 13,888 on 16 June. Since then his Form 4s show only RSU vesting and shares withheld for tax, as of 26 November 2026 (the two 18 November Form 4s are code F, tax withholding; the only later Form 4, filed 23 November, is another executive's 10b5-1 sale). Recheck his record whenever the claim comes up.</p>",
+          "text": "\"Noto keeps buying.\" The sub, and outside posters, cite CEO Anthony Noto's purchases as a vote of confidence. His 2026 open-market purchases were 56,000 shares on 2 March, 28,900 on 17 March, 15,878 on 8 May, 15,545 on 11 May and 13,888 on 16 June. Since then his Form 4s show only RSU vesting and shares withheld for tax, as of 26 November 2026 (the two 18 November Form 4s are code F, tax withholding; the only later Form 4, filed 23 November, is another executive's 10b5-1 sale). Recheck his record whenever the claim comes up. Verified against Noto's EDGAR insider transaction page · 2026-11-18",
           "status": "verified",
           "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.sec.gov/cgi-bin/own-disp?action=getowner&amp;CIK=0001613438\" target=\"_blank\" rel=\"noopener noreferrer\">Noto's EDGAR insider transaction page</a> · 2026-11-18</p>",
           "updated": "2026-11-18",
