@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-26",
+  "generated": "2026-11-29",
   "meta": {
     "feed": "sofistock",
     "title": "SoFi Stock Digest",
@@ -20,6 +20,120 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-11-29",
+      "title": "SoFi stock digest",
+      "intro_html": "<p>A thin holiday run. Hot held no new discussion posts, only the 26 and 27 November chats and the 28–29 November weekend chat. The stock rose 2.30% in the half-day session on 27 November, and a member pointed to a small Indiana bank failure the same day as a possible source of Monday volatility. EDGAR shows nothing filed since the 23 November Form 4 covered last run. No story qualified for Must know: there were no results, guidance changes, filings or company announcements in the window.</p>",
+      "sections": [
+        {
+          "heading": "Fundamentals and valuation",
+          "category": "valuation",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>SOFI closed at $13.37 on 27 November, up 2.30% from $13.07, after trading between $13.10 and $13.56.</strong>",
+              "html": "<p><strong>SOFI closed at $13.37 on 27 November, up 2.30% from $13.07, after trading between $13.10 and $13.56.</strong> Markets were shut on 26 November for Thanksgiving, and the 27th was a shortened session. In the <a href=\"https://www.reddit.com/r/sofistock/comments/1y6nr7j/\" target=\"_blank\" rel=\"noopener noreferrer\">27 November chat</a> one member wrote &quot;Sofi is up over 2% today. Looking at this subReddit, you would think it was a huge loser&quot;, and another &quot;Up over 4% in pre market&quot;, answered with &quot;Sofi fills gaps 98% of the time&quot;. A member who sold covered calls wrote that their &quot;aggresive $13.5 covered calls are loving it&quot;, and another complained it was &quot;the shittest move today compared with every other&quot;. The 4% premarket figure was not checked; the page used shows an open of $13.55.</p>",
+              "text": "SOFI closed at $13.37 on 27 November, up 2.30% from $13.07, after trading between $13.10 and $13.56. Markets were shut on 26 November for Thanksgiving, and the 27th was a shortened session. In the 27 November chat one member wrote \"Sofi is up over 2% today. Looking at this subReddit, you would think it was a huge loser\", and another \"Up over 4% in pre market\", answered with \"Sofi fills gaps 98% of the time\". A member who sold covered calls wrote that their \"aggresive $13.5 covered calls are loving it\", and another complained it was \"the shittest move today compared with every other\". The 4% premarket figure was not checked; the page used shows an open of $13.55. the close, range, previous close and open are Verified against stockanalysis.com's SOFI quote and price history as of the 27 November close; the chat figures are Single source, as posted",
+              "status": "verified",
+              "status_html": "<p>the close, range, previous close and open are <strong>Verified</strong> against <a href=\"https://stockanalysis.com/stocks/sofi/history/\" target=\"_blank\" rel=\"noopener noreferrer\">stockanalysis.com's SOFI quote and price history</a> as of the 27 November close; the chat figures are Single source, as posted</p>",
+              "updated": null,
+              "sources": [
+                "r/sofistock",
+                "stockanalysis.com"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>A member asks whether Friday's bank failure will make Monday volatile, and a reply says SoFi's exposure is small.</strong>",
+              "html": "<p><strong>A member asks whether Friday's bank failure will make Monday volatile, and a reply says SoFi's exposure is small.</strong> The <a href=\"https://www.reddit.com/r/sofistock/comments/1y7gp9z/\" target=\"_blank\" rel=\"noopener noreferrer\">weekend chat</a> comment links CNN's &quot;Federal regulators shut $6 billion Indiana lender in biggest bank failure in over two years&quot; and says &quot;I know it does not affect SoFi&quot;. A reply says the bank &quot;collapsed due to the loan leverage on mortgages&quot; and that SoFi's &quot;mortgage portfolio … is a bit small to care&quot;. The FDIC confirms that the Office of the Comptroller of the Currency closed United Fidelity Bank, fsb, of Evansville, Indiana, on 27 November, and that First-Citizens Bank &amp; Trust assumed substantially all of its deposits and assets. The $6 billion size and the mortgage explanation were not checked: the CNN article refused the fetch and the FDIC pages state neither.</p>",
+              "text": "A member asks whether Friday's bank failure will make Monday volatile, and a reply says SoFi's exposure is small. The weekend chat comment links CNN's \"Federal regulators shut $6 billion Indiana lender in biggest bank failure in over two years\" and says \"I know it does not affect SoFi\". A reply says the bank \"collapsed due to the loan leverage on mortgages\" and that SoFi's \"mortgage portfolio … is a bit small to care\". The FDIC confirms that the Office of the Comptroller of the Currency closed United Fidelity Bank, fsb, of Evansville, Indiana, on 27 November, and that First-Citizens Bank & Trust assumed substantially all of its deposits and assets. The $6 billion size and the mortgage explanation were not checked: the CNN article refused the fetch and the FDIC pages state neither. the closure is Verified against the FDIC failed bank list entry ; the size and cause are Single source, as posted",
+              "status": "verified",
+              "status_html": "<p>the closure is <strong>Verified</strong> against <a href=\"https://www.fdic.gov/bank-failures/failed-bank-list/united-fidelity-bank-fsb\" target=\"_blank\" rel=\"noopener noreferrer\">the FDIC failed bank list entry</a>; the size and cause are Single source, as posted</p>",
+              "updated": null,
+              "sources": [
+                "r/sofistock",
+                "fdic.gov"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>The mood lifted a little with the price.</strong>",
+              "html": "<p><strong>The mood lifted a little with the price.</strong> Besides the &quot;Cheer up! Happy holidays!&quot; comment, one member says they are &quot;still adding&quot; and &quot;willing to be an indescriminate buyer sub $15&quot;, while another answers &quot;We are never seeing $16 onThanksgiving again&quot; with &quot;I'm thankful that we will never see $16 again&quot;. The 26 November chat holds only holiday greetings. The credit card cap thread from last run grew to 20 comments, all saying the cap will not pass or would hurt card issuers more than SoFi; nothing new was sourced.</p>",
+              "text": "The mood lifted a little with the price. Besides the \"Cheer up! Happy holidays!\" comment, one member says they are \"still adding\" and \"willing to be an indescriminate buyer sub $15\", while another answers \"We are never seeing $16 onThanksgiving again\" with \"I'm thankful that we will never see $16 again\". The 26 November chat holds only holiday greetings. The credit card cap thread from last run grew to 20 comments, all saying the cap will not pass or would hurt card issuers more than SoFi; nothing new was sourced.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>The countdown comment reads &quot;60 days until Q4 earnings&quot; on 28 November and &quot;59 days&quot; on 29 November.</strong>",
+              "html": "<p><strong>The countdown comment reads &quot;60 days until Q4 earnings&quot; on 28 November and &quot;59 days&quot; on 29 November.</strong> SoFi has still not announced the date.</p>",
+              "text": "The countdown comment reads \"60 days until Q4 earnings\" on 28 November and \"59 days\" on 29 November. SoFi has still not announced the date.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> sofistock (25 hot posts; the 26 and 27 November chats, the 28–29 November weekend chat and the credit card cap thread were fetched).",
+              "html": "<p><strong>Read:</strong> sofistock (25 hot posts; the 26 and 27 November chats, the 28–29 November weekend chat and the credit card cap thread were fetched). Everything else on hot, from the 11–25 November chats to &quot;HODL tight&quot;, &quot;Not my first Rodeo&quot;, the ARK and BitGo posts, was covered in earlier entries. A 27 November chat comment links an X post with only the word &quot;bullish?&quot;; it was not opened, because X posts are not fetchable and the comment says nothing about its content. <strong>Sources checked:</strong> SoFi's SEC filings, through the <a href=\"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001818874&amp;type=&amp;dateb=&amp;owner=include&amp;count=40\" target=\"_blank\" rel=\"noopener noreferrer\">EDGAR browse page</a>, read with WebFetch; the newest filing is the 23 November Form 4 covered last run. SoFi's investor news page was not fetched, since it has returned an empty &quot;Loading&quot; template in the last three runs; a web search and <a href=\"https://stockanalysis.com/stocks/sofi/\" target=\"_blank\" rel=\"noopener noreferrer\">stockanalysis.com's SOFI news list</a> were used in its place, and neither shows a SoFi announcement after about 19 November.</p>",
+              "text": "Read: sofistock (25 hot posts; the 26 and 27 November chats, the 28–29 November weekend chat and the credit card cap thread were fetched). Everything else on hot, from the 11–25 November chats to \"HODL tight\", \"Not my first Rodeo\", the ARK and BitGo posts, was covered in earlier entries. A 27 November chat comment links an X post with only the word \"bullish?\"; it was not opened, because X posts are not fetchable and the comment says nothing about its content. Sources checked: SoFi's SEC filings, through the EDGAR browse page , read with WebFetch; the newest filing is the 23 November Form 4 covered last run. SoFi's investor news page was not fetched, since it has returned an empty \"Loading\" template in the last three runs; a web search and stockanalysis.com's SOFI news list were used in its place, and neither shows a SoFi announcement after about 19 November.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [
+                "SEC filing",
+                "stockanalysis.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong> none.",
+              "html": "<p><strong>Announced, not discussed:</strong> none.</p>",
+              "text": "Announced, not discussed: none.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> none; the scan flagged no unfamiliar recurring terms this run.",
+              "html": "<p><strong>Flagged terms set aside:</strong> none; the scan flagged no unfamiliar recurring terms this run.</p>",
+              "text": "Flagged terms set aside: none; the scan flagged no unfamiliar recurring terms this run.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-26",
       "title": "SoFi stock digest",
