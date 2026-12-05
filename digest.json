@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02",
+  "generated": "2026-12-05",
   "meta": {
     "feed": "sofistock",
     "title": "SoFi Stock Digest",
@@ -20,6 +20,149 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-12-05",
+      "title": "SoFi stock digest",
+      "intro_html": "<p>The stock gave back the week's gains, closing at $12.94 on 4 December after falls on each of the last three days. The chats tied the drop to a crypto sell-off over quantum-computing fears and to a Goldman Sachs target cut, and a member's 2027 forecast post drew the run's only real valuation debate. EDGAR shows nothing filed since 23 November. No story qualified for Must know: there were no results, guidance changes, SoFi filings or company announcements in the window.</p>",
+      "sections": [
+        {
+          "heading": "Fundamentals and valuation",
+          "category": "valuation",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>SOFI closed at $13.78 on 2 December (down 0.51%), $13.48 on 3 December (down 2.18%) and $12.94 on 4 December (down 4.01%), after trading as low as $12.86 that day.</strong>",
+              "html": "<p><strong>SOFI closed at $13.78 on 2 December (down 0.51%), $13.48 on 3 December (down 2.18%) and $12.94 on 4 December (down 4.01%), after trading as low as $12.86 that day.</strong> In the <a href=\"https://www.reddit.com/r/sofistock/comments/1ybofj2/\" target=\"_blank\" rel=\"noopener noreferrer\">3 December chat</a> one member wrote &quot;Took all week to gain 60 cents and wiped out in a second overnight&quot;, and in the <a href=\"https://www.reddit.com/r/sofistock/comments/1ycio0g/\" target=\"_blank\" rel=\"noopener noreferrer\">4 December chat</a> another asked &quot;Is 51 percent down year to date good?&quot;. GuruFocus puts the year-to-date fall at 50.6%; that figure was not checked against a price series.</p>",
+              "text": "SOFI closed at $13.78 on 2 December (down 0.51%), $13.48 on 3 December (down 2.18%) and $12.94 on 4 December (down 4.01%), after trading as low as $12.86 that day. In the 3 December chat one member wrote \"Took all week to gain 60 cents and wiped out in a second overnight\", and in the 4 December chat another asked \"Is 51 percent down year to date good?\". GuruFocus puts the year-to-date fall at 50.6%; that figure was not checked against a price series. the closes, changes and low are Verified against stockanalysis.com's SOFI price history , last updated 4 December; the year-to-date figures are Reported, from the chat and GuruFocus",
+              "status": "verified",
+              "status_html": "<p>the closes, changes and low are <strong>Verified</strong> against <a href=\"https://stockanalysis.com/stocks/sofi/history/\" target=\"_blank\" rel=\"noopener noreferrer\">stockanalysis.com's SOFI price history</a>, last updated 4 December; the year-to-date figures are Reported, from the chat and <a href=\"https://www.gurufocus.com/news/9240853/a-look-at-sofi-technologies-inc-sofi-after-40-decline-gf-value-1612-vs-price-1294\" target=\"_blank\" rel=\"noopener noreferrer\">GuruFocus</a></p>",
+              "updated": null,
+              "sources": [
+                "r/sofistock",
+                "stockanalysis.com",
+                "gurufocus.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Goldman Sachs kept SoFi at Hold and cut its target to $16 from $18 on 3 December.</strong>",
+              "html": "<p><strong>Goldman Sachs kept SoFi at Hold and cut its target to $16 from $18 on 3 December.</strong> A member posted the moomoo headline in the <a href=\"https://www.reddit.com/r/sofistock/comments/1ycio0g/\" target=\"_blank\" rel=\"noopener noreferrer\">4 December chat</a>; replies were &quot;Because they are shorting it&quot; and &quot;And Noto says nothing&quot;. stockanalysis.com's forecast page also now lists Rothschild &amp; Co Redburn at Hold with a $16 target on 1 December, which last run could not confirm.</p>",
+              "text": "Goldman Sachs kept SoFi at Hold and cut its target to $16 from $18 on 3 December. A member posted the moomoo headline in the 4 December chat ; replies were \"Because they are shorting it\" and \"And Noto says nothing\". stockanalysis.com's forecast page also now lists Rothschild & Co Redburn at Hold with a $16 target on 1 December, which last run could not confirm. Reported · listed on stockanalysis.com's SOFI forecast page , last updated 3 December; the note itself is not public",
+              "status": "reported",
+              "status_html": "<p>Reported · listed on <a href=\"https://stockanalysis.com/stocks/sofi/forecast/\" target=\"_blank\" rel=\"noopener noreferrer\">stockanalysis.com's SOFI forecast page</a>, last updated 3 December; the note itself is not public</p>",
+              "updated": null,
+              "sources": [
+                "r/sofistock",
+                "stockanalysis.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A member's post forecasts &quot;$0.99 in adjusted EPS&quot; for 2027 and &quot;a $26.20 weighted price target&quot;.</strong>",
+              "html": "<p><strong>A member's post forecasts &quot;$0.99 in adjusted EPS&quot; for 2027 and &quot;a $26.20 weighted price target&quot;.</strong> The <a href=\"https://www.reddit.com/r/sofistock/comments/1ybvpjv/sofi_2027_forecast_099_in_adjusted_eps_and_a_2620/\" target=\"_blank\" rel=\"noopener noreferrer\">post</a> (85 points, 30 comments) is a link post whose body the tool does not return, so only the title and comments were read. SoFi's own 2027 guide is about 90 cents (see the tracker). The poster replied that the company is &quot;executing at a very high level despite pretty mediocre economic conditions&quot;. Commenters challenged it: one asked &quot;What are you drawing a 28x multiple from?&quot;, and another compared SoFi with Ally and OneMain at &quot;sub 10x P/E&quot; and called the valuation &quot;crazy&quot;, saying most revenue and profit &quot;comes from loans&quot;. Others said the multiple &quot;won't exist without&quot; growth in the tech platform. One commenter asked whether it allowed for rate hikes, and a reply said the guidance &quot;accounted for 2 more in 2026 and 2 in 2027&quot;; the Q3 release states no rate assumption.</p>",
+              "text": "A member's post forecasts \"$0.99 in adjusted EPS\" for 2027 and \"a $26.20 weighted price target\". The post (85 points, 30 comments) is a link post whose body the tool does not return, so only the title and comments were read. SoFi's own 2027 guide is about 90 cents (see the tracker). The poster replied that the company is \"executing at a very high level despite pretty mediocre economic conditions\". Commenters challenged it: one asked \"What are you drawing a 28x multiple from?\", and another compared SoFi with Ally and OneMain at \"sub 10x P/E\" and called the valuation \"crazy\", saying most revenue and profit \"comes from loans\". Others said the multiple \"won't exist without\" growth in the tech platform. One commenter asked whether it allowed for rate hikes, and a reply said the guidance \"accounted for 2 more in 2026 and 2 in 2027\"; the Q3 release states no rate assumption. Single source · figures are as posted; not independently computed; the post's method could not be read",
+              "status": "single-source",
+              "status_html": "<p>Single source · figures are as posted; not independently computed; the post's method could not be read</p>",
+              "updated": null,
+              "sources": [
+                "r/sofistock"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Members blamed the 3–4 December fall on a crypto sell-off over quantum computing.</strong>",
+              "html": "<p><strong>Members blamed the 3–4 December fall on a crypto sell-off over quantum computing.</strong> In the 3 December chat one wrote &quot;Quantum computers can crack bitcoin. Today SoFi is a bitcoin stock&quot;, another asked whether &quot;a bank with a tech side&quot; could fix &quot;this RSA risk&quot;, and in the <a href=\"https://www.reddit.com/r/sofistock/comments/1ydcdxo/\" target=\"_blank\" rel=\"noopener noreferrer\">weekend chat</a> one wrote &quot;as a digital bank we have to worry about cryptography as well&quot;. CNBC reports that crypto &quot;sold off dramatically on Thursday&quot; (3 December) after the NSA warned businesses to speed up a move to post-quantum cryptography, and that bitcoin fell below $50,000 on 4 December; ABC (Australia) dates that drop to 5 December and says the NSA &quot;has not specifically identified bitcoin's cryptography as being vulnerable&quot;. No post said SoFi itself is exposed, and nothing links its crypto products to the sell-off.</p>",
+              "text": "Members blamed the 3–4 December fall on a crypto sell-off over quantum computing. In the 3 December chat one wrote \"Quantum computers can crack bitcoin. Today SoFi is a bitcoin stock\", another asked whether \"a bank with a tech side\" could fix \"this RSA risk\", and in the weekend chat one wrote \"as a digital bank we have to worry about cryptography as well\". CNBC reports that crypto \"sold off dramatically on Thursday\" (3 December) after the NSA warned businesses to speed up a move to post-quantum cryptography, and that bitcoin fell below $50,000 on 4 December; ABC (Australia) dates that drop to 5 December and says the NSA \"has not specifically identified bitcoin's cryptography as being vulnerable\". No post said SoFi itself is exposed, and nothing links its crypto products to the sell-off. Reported · the sell-off and warning per CNBC and ABC , which disagree on the date bitcoin broke $50,000; NSA's own statement returned HTTP 403",
+              "status": "reported",
+              "status_html": "<p>Reported · the sell-off and warning per <a href=\"https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC</a> and <a href=\"https://www.abc.net.au/news/2026-12-05/cybersecurity-risk-scares-bitcoin-cryptocurrencies-down/107465566\" target=\"_blank\" rel=\"noopener noreferrer\">ABC</a>, which disagree on the date bitcoin broke $50,000; NSA's own statement returned HTTP 403</p>",
+              "updated": "2026-12-05",
+              "sources": [
+                "r/sofistock",
+                "CNBC",
+                "abc.net.au"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>The mood soured again after last run's buying talk.</strong>",
+              "html": "<p><strong>The mood soured again after last run's buying talk.</strong> The 4 December chat has &quot;Nothing more than a zombie stock&quot; and &quot;When the market is down, it's down more. When the market's up, it's up less&quot;, against &quot;Looking for a bigger discount to buy&quot; and a reply that the forward P/E is &quot;14&quot; for &quot;a company guiding 50% eps growth&quot;. The 3 December chat has &quot;MMs screwing with the stock everyday&quot;, which the tracker already holds as Unconfirmed. One member says price is testing resistance near &quot;$13.86&quot; and wants it not to retest the channel's support; that is one member's chart reading.</p>",
+              "text": "The mood soured again after last run's buying talk. The 4 December chat has \"Nothing more than a zombie stock\" and \"When the market is down, it's down more. When the market's up, it's up less\", against \"Looking for a bigger discount to buy\" and a reply that the forward P/E is \"14\" for \"a company guiding 50% eps growth\". The 3 December chat has \"MMs screwing with the stock everyday\", which the tracker already holds as Unconfirmed. One member says price is testing resistance near \"$13.86\" and wants it not to retest the channel's support; that is one member's chart reading.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>The countdown comment reads &quot;56 days until Q4 earnings&quot; on 2 December, &quot;55&quot; on 3 December and &quot;54&quot; on 4 December.</strong>",
+              "html": "<p><strong>The countdown comment reads &quot;56 days until Q4 earnings&quot; on 2 December, &quot;55&quot; on 3 December and &quot;54&quot; on 4 December.</strong> SoFi has still not announced the date.</p>",
+              "text": "The countdown comment reads \"56 days until Q4 earnings\" on 2 December, \"55\" on 3 December and \"54\" on 4 December. SoFi has still not announced the date.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> sofistock (the saved hot list holds 25 posts, though the scan report says 8; the 2, 3 and 4 December chats, the 5–6 December weekend chat…",
+              "html": "<p><strong>Read:</strong> sofistock (the saved hot list holds 25 posts, though the scan report says 8; the 2, 3 and 4 December chats, the 5–6 December weekend chat and the 2027 forecast post were fetched). Everything else on hot, from the 17 November to 1 December chats to the GTA VI, &quot;HODL tight&quot;, &quot;Not my first Rodeo&quot; and credit card cap posts, was covered in earlier entries. <strong>Sources checked:</strong> SoFi's SEC filings, through the <a href=\"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001818874&amp;type=&amp;dateb=&amp;owner=include&amp;count=40\" target=\"_blank\" rel=\"noopener noreferrer\">EDGAR browse page</a>, read with WebFetch; the newest filing is still the 23 November Form 4 and the newest 8-K is from 27 October. SoFi's investor news page was not fetched, since it has returned an empty &quot;Loading&quot; template in the last five runs; a web search and <a href=\"https://stockanalysis.com/stocks/sofi/\" target=\"_blank\" rel=\"noopener noreferrer\">stockanalysis.com's SOFI news list</a> were used in its place, and neither shows a SoFi announcement in December.</p>",
+              "text": "Read: sofistock (the saved hot list holds 25 posts, though the scan report says 8; the 2, 3 and 4 December chats, the 5–6 December weekend chat and the 2027 forecast post were fetched). Everything else on hot, from the 17 November to 1 December chats to the GTA VI, \"HODL tight\", \"Not my first Rodeo\" and credit card cap posts, was covered in earlier entries. Sources checked: SoFi's SEC filings, through the EDGAR browse page , read with WebFetch; the newest filing is still the 23 November Form 4 and the newest 8-K is from 27 October. SoFi's investor news page was not fetched, since it has returned an empty \"Loading\" template in the last five runs; a web search and stockanalysis.com's SOFI news list were used in its place, and neither shows a SoFi announcement in December.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [
+                "SEC filing",
+                "stockanalysis.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong> none.",
+              "html": "<p><strong>Announced, not discussed:</strong> none.</p>",
+              "text": "Announced, not discussed: none.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> none; the scan flagged no unfamiliar recurring terms this run.",
+              "html": "<p><strong>Flagged terms set aside:</strong> none; the scan flagged no unfamiliar recurring terms this run.</p>",
+              "text": "Flagged terms set aside: none; the scan flagged no unfamiliar recurring terms this run.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "title": "SoFi stock digest",
@@ -3055,11 +3198,11 @@
         },
         {
           "headline": "<strong>Sell-side targets after Q3, all raised: StoneX $27 (Buy), Scotiabank $26 (Sector Outperform), UBS $22 (Neutral), Monness Crespi $22 (Buy, initiated at $20 on or about 26 October), Goldman Sachs $18, TD Cowen $18, Wells Fargo $18, KBW $16 (Underperform). Truist stays at $16, cut two days before the print.</strong>",
-          "html": "<p><strong>Sell-side targets after Q3, all raised: StoneX $27 (Buy), Scotiabank $26 (Sector Outperform), UBS $22 (Neutral), Monness Crespi $22 (Buy, initiated at $20 on or about 26 October), Goldman Sachs $18, TD Cowen $18, Wells Fargo $18, KBW $16 (Underperform). Truist stays at $16, cut two days before the print.</strong> Members put Citi at $30. On 3 November two members posted that Truist raised to $17 from $16; no secondary coverage of that note was found. On 1 December a member posted a moomoo headline that Rothschild &amp; Co Redburn initiated at Hold with a $16 target, and on 30 November one that UBS kept Hold at $22; stockanalysis.com does not list the Redburn note, and the only Redburn initiation a search found is August 2025's, at $20.50. Kept as a record of what was published, not as a forecast. The sub reads bearish targets as price floors, which they are not.</p>",
-          "text": "Sell-side targets after Q3, all raised: StoneX $27 (Buy), Scotiabank $26 (Sector Outperform), UBS $22 (Neutral), Monness Crespi $22 (Buy, initiated at $20 on or about 26 October), Goldman Sachs $18, TD Cowen $18, Wells Fargo $18, KBW $16 (Underperform). Truist stays at $16, cut two days before the print. Members put Citi at $30. On 3 November two members posted that Truist raised to $17 from $16; no secondary coverage of that note was found. On 1 December a member posted a moomoo headline that Rothschild & Co Redburn initiated at Hold with a $16 target, and on 30 November one that UBS kept Hold at $22; stockanalysis.com does not list the Redburn note, and the only Redburn initiation a search found is August 2025's, at $20.50. Kept as a record of what was published, not as a forecast. The sub reads bearish targets as price floors, which they are not. Reported · TheFly headlines on stockanalysis.com ; StoneX's and KBW's pre-print calls Verified against CNBC and StreetInsider; Citi's $30 is Single source; Truist's reported $17 and Redburn's reported $16 are Unconfirmed ; none of the notes is public · 2026-12-02",
+          "html": "<p><strong>Sell-side targets after Q3, all raised: StoneX $27 (Buy), Scotiabank $26 (Sector Outperform), UBS $22 (Neutral), Monness Crespi $22 (Buy, initiated at $20 on or about 26 October), Goldman Sachs $18, TD Cowen $18, Wells Fargo $18, KBW $16 (Underperform). Truist stays at $16, cut two days before the print.</strong> Members put Citi at $30. On 3 November two members posted that Truist raised to $17 from $16; no secondary coverage of that note was found. Since then: UBS kept Hold at $22 on 30 November; Rothschild &amp; Co Redburn is listed at Hold with a $16 target on 1 December (a member's moomoo headline called it an initiation, stockanalysis.com calls it &quot;Maintains&quot;); and Goldman Sachs kept Hold and cut to $16 from $18 on 3 December. Kept as a record of what was published, not as a forecast. The sub reads bearish targets as price floors, which they are not.</p>",
+          "text": "Sell-side targets after Q3, all raised: StoneX $27 (Buy), Scotiabank $26 (Sector Outperform), UBS $22 (Neutral), Monness Crespi $22 (Buy, initiated at $20 on or about 26 October), Goldman Sachs $18, TD Cowen $18, Wells Fargo $18, KBW $16 (Underperform). Truist stays at $16, cut two days before the print. Members put Citi at $30. On 3 November two members posted that Truist raised to $17 from $16; no secondary coverage of that note was found. Since then: UBS kept Hold at $22 on 30 November; Rothschild & Co Redburn is listed at Hold with a $16 target on 1 December (a member's moomoo headline called it an initiation, stockanalysis.com calls it \"Maintains\"); and Goldman Sachs kept Hold and cut to $16 from $18 on 3 December. Kept as a record of what was published, not as a forecast. The sub reads bearish targets as price floors, which they are not. Reported · TheFly headlines on stockanalysis.com and its forecast page ; StoneX's and KBW's pre-print calls Verified against CNBC and StreetInsider; Citi's $30 is Single source; Truist's reported $17 is Unconfirmed ; none of the notes is public · 2026-12-05",
           "status": "reported",
-          "status_html": "<p>Reported · TheFly headlines on <a href=\"https://stockanalysis.com/stocks/sofi/\" target=\"_blank\" rel=\"noopener noreferrer\">stockanalysis.com</a>; StoneX's and KBW's pre-print calls <strong>Verified</strong> against <a href=\"https://www.cnbc.com/2026/10/13/sofi-stock-stonex-buy-rating.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC</a> and StreetInsider; Citi's $30 is Single source; Truist's reported $17 and Redburn's reported $16 are <strong>Unconfirmed</strong>; none of the notes is public · 2026-12-02</p>",
-          "updated": "2026-12-02",
+          "status_html": "<p>Reported · TheFly headlines on <a href=\"https://stockanalysis.com/stocks/sofi/\" target=\"_blank\" rel=\"noopener noreferrer\">stockanalysis.com</a> and its <a href=\"https://stockanalysis.com/stocks/sofi/forecast/\" target=\"_blank\" rel=\"noopener noreferrer\">forecast page</a>; StoneX's and KBW's pre-print calls <strong>Verified</strong> against <a href=\"https://www.cnbc.com/2026/10/13/sofi-stock-stonex-buy-rating.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC</a> and StreetInsider; Citi's $30 is Single source; Truist's reported $17 is <strong>Unconfirmed</strong>; none of the notes is public · 2026-12-05</p>",
+          "updated": "2026-12-05",
           "sources": [
             "stockanalysis.com",
             "CNBC"
@@ -3109,8 +3252,8 @@
       "items": [
         {
           "headline": "<strong>SoFi Earn (SOFIE), a tokenized deposit at a 4.40% APY, launched 22 October 2026 and rolls out to SoFi Crypto members through November 2026.</strong>",
-          "html": "<p><strong>SoFi Earn (SOFIE), a tokenized deposit at a 4.40% APY, launched 22 October 2026 and rolls out to SoFi Crypto members through November 2026.</strong> SoFi calls it the first and only national bank-issued tokenized deposit for consumers, and its fifth new crypto offering in under a year. One SOFIE is a dollar on deposit at SoFi Bank, N.A., convertible 1:1 into the SoFiUSD stablecoin; the FDIC coverage attaches to SOFIE and not to SoFiUSD. No deposit-balance or revenue figure has been attached to it. The rollout finishes after the Q3 print, so look for it in Q4 deposit and crypto disclosure rather than on 27 October. As of 2 December no SoFi announcement that the rollout finished was found; the newsroom returns HTTP 403 and stockanalysis.com lists nothing on it.</p>",
-          "text": "SoFi Earn (SOFIE), a tokenized deposit at a 4.40% APY, launched 22 October 2026 and rolls out to SoFi Crypto members through November 2026. SoFi calls it the first and only national bank-issued tokenized deposit for consumers, and its fifth new crypto offering in under a year. One SOFIE is a dollar on deposit at SoFi Bank, N.A., convertible 1:1 into the SoFiUSD stablecoin; the FDIC coverage attaches to SOFIE and not to SoFiUSD. No deposit-balance or revenue figure has been attached to it. The rollout finishes after the Q3 print, so look for it in Q4 deposit and crypto disclosure rather than on 27 October. As of 2 December no SoFi announcement that the rollout finished was found; the newsroom returns HTTP 403 and stockanalysis.com lists nothing on it. Verified that the product and rate were announced, against SoFi's newsroom release as indexed and The Block ; the newsroom page and rate sheet return HTTP 403 to an automated request · 2026-10-23",
+          "html": "<p><strong>SoFi Earn (SOFIE), a tokenized deposit at a 4.40% APY, launched 22 October 2026 and rolls out to SoFi Crypto members through November 2026.</strong> SoFi calls it the first and only national bank-issued tokenized deposit for consumers, and its fifth new crypto offering in under a year. One SOFIE is a dollar on deposit at SoFi Bank, N.A., convertible 1:1 into the SoFiUSD stablecoin; the FDIC coverage attaches to SOFIE and not to SoFiUSD. No deposit-balance or revenue figure has been attached to it. The rollout finishes after the Q3 print, so look for it in Q4 deposit and crypto disclosure rather than on 27 October. As of 5 December no SoFi announcement that the rollout finished was found; the newsroom returns HTTP 403, and stockanalysis.com and a web search list nothing on it.</p>",
+          "text": "SoFi Earn (SOFIE), a tokenized deposit at a 4.40% APY, launched 22 October 2026 and rolls out to SoFi Crypto members through November 2026. SoFi calls it the first and only national bank-issued tokenized deposit for consumers, and its fifth new crypto offering in under a year. One SOFIE is a dollar on deposit at SoFi Bank, N.A., convertible 1:1 into the SoFiUSD stablecoin; the FDIC coverage attaches to SOFIE and not to SoFiUSD. No deposit-balance or revenue figure has been attached to it. The rollout finishes after the Q3 print, so look for it in Q4 deposit and crypto disclosure rather than on 27 October. As of 5 December no SoFi announcement that the rollout finished was found; the newsroom returns HTTP 403, and stockanalysis.com and a web search list nothing on it. Verified that the product and rate were announced, against SoFi's newsroom release as indexed and The Block ; the newsroom page and rate sheet return HTTP 403 to an automated request · 2026-10-23",
           "status": "verified",
           "status_html": "<p><strong>Verified</strong> that the product and rate were announced, against <a href=\"https://www.sofi.com/newsroom/sofi-launches-sofi-earn-sofie-the-first-and-only-national-bank-issued-tokenized-deposit-for-consumers/\" target=\"_blank\" rel=\"noopener noreferrer\">SoFi's newsroom release</a> as indexed and <a href=\"https://www.theblock.co/news/business/2026-10-22-sofi-fdic-insured-tokenized-deposit-421916\" target=\"_blank\" rel=\"noopener noreferrer\">The Block</a>; the newsroom page and rate sheet return HTTP 403 to an automated request · 2026-10-23</p>",
           "updated": "2026-10-23",
@@ -3242,8 +3385,8 @@
         },
         {
           "headline": "<strong>&quot;Noto keeps buying.&quot;</strong> The sub, and outside posters, cite CEO Anthony Noto&#x27;s purchases as a vote of confidence.",
-          "html": "<p><strong>&quot;Noto keeps buying.&quot;</strong> The sub, and outside posters, cite CEO Anthony Noto's purchases as a vote of confidence. His 2026 open-market purchases were 56,000 shares on 2 March, 28,900 on 17 March, 15,878 on 8 May, 15,545 on 11 May and 13,888 on 16 June. Since then his Form 4s show only RSU vesting and shares withheld for tax, as of 2 December 2026 (the two 18 November Form 4s are code F, tax withholding; the only later Form 4, filed 23 November, is another executive's 10b5-1 sale, and nothing has been filed since). Recheck his record whenever the claim comes up.</p>",
-          "text": "\"Noto keeps buying.\" The sub, and outside posters, cite CEO Anthony Noto's purchases as a vote of confidence. His 2026 open-market purchases were 56,000 shares on 2 March, 28,900 on 17 March, 15,878 on 8 May, 15,545 on 11 May and 13,888 on 16 June. Since then his Form 4s show only RSU vesting and shares withheld for tax, as of 2 December 2026 (the two 18 November Form 4s are code F, tax withholding; the only later Form 4, filed 23 November, is another executive's 10b5-1 sale, and nothing has been filed since). Recheck his record whenever the claim comes up. Verified against Noto's EDGAR insider transaction page · 2026-11-18",
+          "html": "<p><strong>&quot;Noto keeps buying.&quot;</strong> The sub, and outside posters, cite CEO Anthony Noto's purchases as a vote of confidence. His 2026 open-market purchases were 56,000 shares on 2 March, 28,900 on 17 March, 15,878 on 8 May, 15,545 on 11 May and 13,888 on 16 June. Since then his Form 4s show only RSU vesting and shares withheld for tax, as of 5 December 2026 (the two 18 November Form 4s are code F, tax withholding; the only later Form 4, filed 23 November, is another executive's 10b5-1 sale, and nothing has been filed since). Recheck his record whenever the claim comes up.</p>",
+          "text": "\"Noto keeps buying.\" The sub, and outside posters, cite CEO Anthony Noto's purchases as a vote of confidence. His 2026 open-market purchases were 56,000 shares on 2 March, 28,900 on 17 March, 15,878 on 8 May, 15,545 on 11 May and 13,888 on 16 June. Since then his Form 4s show only RSU vesting and shares withheld for tax, as of 5 December 2026 (the two 18 November Form 4s are code F, tax withholding; the only later Form 4, filed 23 November, is another executive's 10b5-1 sale, and nothing has been filed since). Recheck his record whenever the claim comes up. Verified against Noto's EDGAR insider transaction page · 2026-11-18",
           "status": "verified",
           "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.sec.gov/cgi-bin/own-disp?action=getowner&amp;CIK=0001613438\" target=\"_blank\" rel=\"noopener noreferrer\">Noto's EDGAR insider transaction page</a> · 2026-11-18</p>",
           "updated": "2026-11-18",
