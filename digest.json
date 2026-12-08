@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-08",
   "meta": {
     "feed": "sofistock",
     "title": "SoFi Stock Digest",
@@ -20,6 +20,138 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-12-08",
+      "title": "SoFi stock digest",
+      "intro_html": "<p>A thin run. The stock slipped again to close at $12.69 on 7 December, and the chats were mostly frustration plus a few members saying they are buying. The one new discussion post asks the sub for the bear case and drew a useful set of replies on dilution, rate exposure and the &quot;just a bank&quot; question. EDGAR shows nothing filed since 23 November. No story qualified for Must know: there were no results, guidance changes, SoFi filings or company announcements in the window.</p>",
+      "sections": [
+        {
+          "heading": "Fundamentals and valuation",
+          "category": "valuation",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>SOFI closed at $12.69 on 7 December, down 1.93%, after trading between $12.61 and $12.88.</strong>",
+              "html": "<p><strong>SOFI closed at $12.69 on 7 December, down 1.93%, after trading between $12.61 and $12.88.</strong> It was at $12.82, up 1.02%, at 10:07 a.m. Eastern on 8 December. In the <a href=\"https://www.reddit.com/r/sofistock/comments/1yexmj5/\" target=\"_blank\" rel=\"noopener noreferrer\">7 December chat</a> one member wrote that SoFi was &quot;down more than Hood, Upstart, Affirm, Ally, Wells Fargo, Capital One, and Truist combined&quot;, and another &quot;Sofi goes down when every segment of the market goes down but never up&quot;. Neither comparison was checked.</p>",
+              "text": "SOFI closed at $12.69 on 7 December, down 1.93%, after trading between $12.61 and $12.88. It was at $12.82, up 1.02%, at 10:07 a.m. Eastern on 8 December. In the 7 December chat one member wrote that SoFi was \"down more than Hood, Upstart, Affirm, Ally, Wells Fargo, Capital One, and Truist combined\", and another \"Sofi goes down when every segment of the market goes down but never up\". Neither comparison was checked. the close, range and 8 December intraday figure are Verified against stockanalysis.com's SOFI price history as of 10:07 a.m. Eastern on 8 December; the chat comparisons are Single source, as posted",
+              "status": "verified",
+              "status_html": "<p>the close, range and 8 December intraday figure are <strong>Verified</strong> against <a href=\"https://stockanalysis.com/stocks/sofi/history/\" target=\"_blank\" rel=\"noopener noreferrer\">stockanalysis.com's SOFI price history</a> as of 10:07 a.m. Eastern on 8 December; the chat comparisons are Single source, as posted</p>",
+              "updated": null,
+              "sources": [
+                "r/sofistock",
+                "stockanalysis.com"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Due diligence",
+          "category": "dd",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong><a href=\"https://www.reddit.com/r/sofistock/comments/1ydkk88/long_on_sofi_because_i_actually_use_it_every/\" target=\"_blank\" rel=\"noopener noreferrer\">A member who banks with SoFi asks &quot;what am I missing on the bear case?&quot;</a>, and the replies give the sub's main bear arguments in one place.</strong>",
+              "html": "<p><strong><a href=\"https://www.reddit.com/r/sofistock/comments/1ydkk88/long_on_sofi_because_i_actually_use_it_every/\" target=\"_blank\" rel=\"noopener noreferrer\">A member who banks with SoFi asks &quot;what am I missing on the bear case?&quot;</a>, and the replies give the sub's main bear arguments in one place.</strong> The post (108 points, 62 comments) names share dilution, credit risk in a downturn and competition for the tech platform. The most-upvoted reply expects &quot;Further share dilution&quot;, to fund reserves as membership grows, and says SoFi's loans are mostly recent, shorter-term and at higher rates, which it argues leaves it better placed than older banks when rates rise. Others list the bear case as lending-driven revenue that suffers when the Fed hikes, a stock &quot;not in any large index&quot;, and the view that it is &quot;just a bank&quot;, with one saying the thesis leaned &quot;too much on their tech stack getting sold to big banks which has never materialized&quot;. One reply says the tech platform is growing &quot;18% a year&quot; without Chime and that ROTCE is &quot;around 10%&quot;, which it says would get a bank a price-to-tangible-book multiple &quot;sub 1.5&quot;. A reply claiming SoFi &quot;dilute[s] 15 percent a quarter&quot; went unchallenged in the thread. One reply cites net margin of &quot;15.74%&quot; over the last twelve months and &quot;17.59%&quot; for Q3 2026, from a screenshot. None of these figures was checked; the tracker notes the 2026 convertible notes were settled in cash and issued no shares.</p>",
+              "text": "A member who banks with SoFi asks \"what am I missing on the bear case?\" , and the replies give the sub's main bear arguments in one place. The post (108 points, 62 comments) names share dilution, credit risk in a downturn and competition for the tech platform. The most-upvoted reply expects \"Further share dilution\", to fund reserves as membership grows, and says SoFi's loans are mostly recent, shorter-term and at higher rates, which it argues leaves it better placed than older banks when rates rise. Others list the bear case as lending-driven revenue that suffers when the Fed hikes, a stock \"not in any large index\", and the view that it is \"just a bank\", with one saying the thesis leaned \"too much on their tech stack getting sold to big banks which has never materialized\". One reply says the tech platform is growing \"18% a year\" without Chime and that ROTCE is \"around 10%\", which it says would get a bank a price-to-tangible-book multiple \"sub 1.5\". A reply claiming SoFi \"dilute[s] 15 percent a quarter\" went unchallenged in the thread. One reply cites net margin of \"15.74%\" over the last twelve months and \"17.59%\" for Q3 2026, from a screenshot. None of these figures was checked; the tracker notes the 2026 convertible notes were settled in cash and issued no shares. Single source · each reply is one member's argument; figures are as posted, not independently computed",
+              "status": "single-source",
+              "status_html": "<p>Single source · each reply is one member's argument; figures are as posted, not independently computed</p>",
+              "updated": null,
+              "sources": [
+                "r/sofistock"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>The chats split between frustration and buying.</strong>",
+              "html": "<p><strong>The chats split between frustration and buying.</strong> The 7 December chat has &quot;I legit hate noto&quot;, &quot;Boss I'm tired&quot; and &quot;We are never seeing $16 again&quot;, against &quot;Time to load up on shares&quot;; one member predicts the sub will soon be &quot;arguing about the tangible book value again&quot;. In the <a href=\"https://www.reddit.com/r/sofistock/comments/1yfrumt/\" target=\"_blank\" rel=\"noopener noreferrer\">8 December chat</a> members wrote &quot;Buying shares hand over fist&quot; and &quot;$18 EOY 2027 ONLY if we lucky&quot;. A joke that the stock fell because &quot;Tesla decided not to move forward with spacex&quot; appears in both the <a href=\"https://www.reddit.com/r/sofistock/comments/1ydcdxo/\" target=\"_blank\" rel=\"noopener noreferrer\">weekend chat</a> and the 7 December chat; it is sarcasm about the sub's habit of blaming unrelated news, not a claim.</p>",
+              "text": "The chats split between frustration and buying. The 7 December chat has \"I legit hate noto\", \"Boss I'm tired\" and \"We are never seeing $16 again\", against \"Time to load up on shares\"; one member predicts the sub will soon be \"arguing about the tangible book value again\". In the 8 December chat members wrote \"Buying shares hand over fist\" and \"$18 EOY 2027 ONLY if we lucky\". A joke that the stock fell because \"Tesla decided not to move forward with spacex\" appears in both the weekend chat and the 7 December chat; it is sarcasm about the sub's habit of blaming unrelated news, not a claim.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [
+                "r/sofistock"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Members say SoFi was mentioned in a Saturday Night Live sketch.</strong>",
+              "html": "<p><strong>Members say SoFi was mentioned in a Saturday Night Live sketch.</strong> Two weekend chat comments say so, one linking a YouTube video; the video was not opened, and it adds no information about the company.</p>",
+              "text": "Members say SoFi was mentioned in a Saturday Night Live sketch. Two weekend chat comments say so, one linking a YouTube video; the video was not opened, and it adds no information about the company.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>The countdown comment reads &quot;50 days until Q4 earnings&quot; on 8 December, after a few days' absence.</strong>",
+              "html": "<p><strong>The countdown comment reads &quot;50 days until Q4 earnings&quot; on 8 December, after a few days' absence.</strong> SoFi has still not announced the date.</p>",
+              "text": "The countdown comment reads \"50 days until Q4 earnings\" on 8 December, after a few days' absence. SoFi has still not announced the date.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> sofistock (the saved hot list holds 25 posts, though the scan report says 8; the 5–6 December weekend chat, the 7 and 8 December chats an…",
+              "html": "<p><strong>Read:</strong> sofistock (the saved hot list holds 25 posts, though the scan report says 8; the 5–6 December weekend chat, the 7 and 8 December chats and the bear-case post were fetched). Everything else on hot, from the 19 November to 4 December chats to the 2027 forecast, GTA VI, &quot;HODL tight&quot;, &quot;Not my first Rodeo&quot;, credit card cap, untitled picture and SoFi Coach posts, was covered in earlier entries. The 8 December chat had about 18 comments at fetch time. <strong>Sources checked:</strong> SoFi's SEC filings, through the <a href=\"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001818874&amp;type=&amp;dateb=&amp;owner=include&amp;count=40\" target=\"_blank\" rel=\"noopener noreferrer\">EDGAR browse page</a>, read with WebFetch; the newest filing is still the 23 November Form 4. SoFi's investor news page was not fetched, since it has returned an empty &quot;Loading&quot; template in the last six runs; a web search was used in its place and found no SoFi announcement dated December 2026.</p>",
+              "text": "Read: sofistock (the saved hot list holds 25 posts, though the scan report says 8; the 5–6 December weekend chat, the 7 and 8 December chats and the bear-case post were fetched). Everything else on hot, from the 19 November to 4 December chats to the 2027 forecast, GTA VI, \"HODL tight\", \"Not my first Rodeo\", credit card cap, untitled picture and SoFi Coach posts, was covered in earlier entries. The 8 December chat had about 18 comments at fetch time. Sources checked: SoFi's SEC filings, through the EDGAR browse page , read with WebFetch; the newest filing is still the 23 November Form 4. SoFi's investor news page was not fetched, since it has returned an empty \"Loading\" template in the last six runs; a web search was used in its place and found no SoFi announcement dated December 2026.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [
+                "SEC filing"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong> none.",
+              "html": "<p><strong>Announced, not discussed:</strong> none.</p>",
+              "text": "Announced, not discussed: none.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> none; the scan flagged no unfamiliar recurring terms this run.",
+              "html": "<p><strong>Flagged terms set aside:</strong> none; the scan flagged no unfamiliar recurring terms this run.</p>",
+              "text": "Flagged terms set aside: none; the scan flagged no unfamiliar recurring terms this run.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "title": "SoFi stock digest",
@@ -3252,8 +3384,8 @@
       "items": [
         {
           "headline": "<strong>SoFi Earn (SOFIE), a tokenized deposit at a 4.40% APY, launched 22 October 2026 and rolls out to SoFi Crypto members through November 2026.</strong>",
-          "html": "<p><strong>SoFi Earn (SOFIE), a tokenized deposit at a 4.40% APY, launched 22 October 2026 and rolls out to SoFi Crypto members through November 2026.</strong> SoFi calls it the first and only national bank-issued tokenized deposit for consumers, and its fifth new crypto offering in under a year. One SOFIE is a dollar on deposit at SoFi Bank, N.A., convertible 1:1 into the SoFiUSD stablecoin; the FDIC coverage attaches to SOFIE and not to SoFiUSD. No deposit-balance or revenue figure has been attached to it. The rollout finishes after the Q3 print, so look for it in Q4 deposit and crypto disclosure rather than on 27 October. As of 5 December no SoFi announcement that the rollout finished was found; the newsroom returns HTTP 403, and stockanalysis.com and a web search list nothing on it.</p>",
-          "text": "SoFi Earn (SOFIE), a tokenized deposit at a 4.40% APY, launched 22 October 2026 and rolls out to SoFi Crypto members through November 2026. SoFi calls it the first and only national bank-issued tokenized deposit for consumers, and its fifth new crypto offering in under a year. One SOFIE is a dollar on deposit at SoFi Bank, N.A., convertible 1:1 into the SoFiUSD stablecoin; the FDIC coverage attaches to SOFIE and not to SoFiUSD. No deposit-balance or revenue figure has been attached to it. The rollout finishes after the Q3 print, so look for it in Q4 deposit and crypto disclosure rather than on 27 October. As of 5 December no SoFi announcement that the rollout finished was found; the newsroom returns HTTP 403, and stockanalysis.com and a web search list nothing on it. Verified that the product and rate were announced, against SoFi's newsroom release as indexed and The Block ; the newsroom page and rate sheet return HTTP 403 to an automated request · 2026-10-23",
+          "html": "<p><strong>SoFi Earn (SOFIE), a tokenized deposit at a 4.40% APY, launched 22 October 2026 and rolls out to SoFi Crypto members through November 2026.</strong> SoFi calls it the first and only national bank-issued tokenized deposit for consumers, and its fifth new crypto offering in under a year. One SOFIE is a dollar on deposit at SoFi Bank, N.A., convertible 1:1 into the SoFiUSD stablecoin; the FDIC coverage attaches to SOFIE and not to SoFiUSD. No deposit-balance or revenue figure has been attached to it. The rollout finishes after the Q3 print, so look for it in Q4 deposit and crypto disclosure rather than on 27 October. As of 8 December no SoFi announcement that the rollout finished was found; the newsroom returns HTTP 403, and a web search lists nothing on it.</p>",
+          "text": "SoFi Earn (SOFIE), a tokenized deposit at a 4.40% APY, launched 22 October 2026 and rolls out to SoFi Crypto members through November 2026. SoFi calls it the first and only national bank-issued tokenized deposit for consumers, and its fifth new crypto offering in under a year. One SOFIE is a dollar on deposit at SoFi Bank, N.A., convertible 1:1 into the SoFiUSD stablecoin; the FDIC coverage attaches to SOFIE and not to SoFiUSD. No deposit-balance or revenue figure has been attached to it. The rollout finishes after the Q3 print, so look for it in Q4 deposit and crypto disclosure rather than on 27 October. As of 8 December no SoFi announcement that the rollout finished was found; the newsroom returns HTTP 403, and a web search lists nothing on it. Verified that the product and rate were announced, against SoFi's newsroom release as indexed and The Block ; the newsroom page and rate sheet return HTTP 403 to an automated request · 2026-10-23",
           "status": "verified",
           "status_html": "<p><strong>Verified</strong> that the product and rate were announced, against <a href=\"https://www.sofi.com/newsroom/sofi-launches-sofi-earn-sofie-the-first-and-only-national-bank-issued-tokenized-deposit-for-consumers/\" target=\"_blank\" rel=\"noopener noreferrer\">SoFi's newsroom release</a> as indexed and <a href=\"https://www.theblock.co/news/business/2026-10-22-sofi-fdic-insured-tokenized-deposit-421916\" target=\"_blank\" rel=\"noopener noreferrer\">The Block</a>; the newsroom page and rate sheet return HTTP 403 to an automated request · 2026-10-23</p>",
           "updated": "2026-10-23",
@@ -3342,10 +3474,10 @@
         {
           "headline": "<strong>&quot;SoFi is just a bank&quot; versus &quot;SoFi is a fintech&quot;.</strong>",
           "html": "<p><strong>&quot;SoFi is just a bank&quot; versus &quot;SoFi is a fintech&quot;.</strong> This framing sits under most valuation threads. One side says rate moves drive the stock because most revenue is lending. The other says the tech platform and fee businesses are being given no value at all. The 2026-10-14 bear case made it quantitative — lending plus financial services as 93% of segment revenue against a 6.6% tech platform — and the sub answered on comparables rather than on the split.</p>",
-          "text": "\"SoFi is just a bank\" versus \"SoFi is a fintech\". This framing sits under most valuation threads. One side says rate moves drive the stock because most revenue is lending. The other says the tech platform and fee businesses are being given no value at all. The 2026-10-14 bear case made it quantitative — lending plus financial services as 93% of segment revenue against a 6.6% tech platform — and the sub answered on comparables rather than on the split. Single source each time; a debate, not a finding · 2026-10-14",
+          "text": "\"SoFi is just a bank\" versus \"SoFi is a fintech\". This framing sits under most valuation threads. One side says rate moves drive the stock because most revenue is lending. The other says the tech platform and fee businesses are being given no value at all. The 2026-10-14 bear case made it quantitative — lending plus financial services as 93% of segment revenue against a 6.6% tech platform — and the sub answered on comparables rather than on the split. Single source each time; a debate, not a finding · 2026-12-08 (the bear-case thread restated it, with \"The fact that it's just a bank. It's not a revolution\")",
           "status": "single-source",
-          "status_html": "<p>Single source each time; a debate, not a finding · 2026-10-14</p>",
-          "updated": "2026-10-14",
+          "status_html": "<p>Single source each time; a debate, not a finding · 2026-12-08 (the bear-case thread restated it, with &quot;The fact that it's just a bank. It's not a revolution&quot;)</p>",
+          "updated": "2026-12-08",
           "sources": [],
           "due": null,
           "due_label": null
@@ -3385,8 +3517,8 @@
         },
         {
           "headline": "<strong>&quot;Noto keeps buying.&quot;</strong> The sub, and outside posters, cite CEO Anthony Noto&#x27;s purchases as a vote of confidence.",
-          "html": "<p><strong>&quot;Noto keeps buying.&quot;</strong> The sub, and outside posters, cite CEO Anthony Noto's purchases as a vote of confidence. His 2026 open-market purchases were 56,000 shares on 2 March, 28,900 on 17 March, 15,878 on 8 May, 15,545 on 11 May and 13,888 on 16 June. Since then his Form 4s show only RSU vesting and shares withheld for tax, as of 5 December 2026 (the two 18 November Form 4s are code F, tax withholding; the only later Form 4, filed 23 November, is another executive's 10b5-1 sale, and nothing has been filed since). Recheck his record whenever the claim comes up.</p>",
-          "text": "\"Noto keeps buying.\" The sub, and outside posters, cite CEO Anthony Noto's purchases as a vote of confidence. His 2026 open-market purchases were 56,000 shares on 2 March, 28,900 on 17 March, 15,878 on 8 May, 15,545 on 11 May and 13,888 on 16 June. Since then his Form 4s show only RSU vesting and shares withheld for tax, as of 5 December 2026 (the two 18 November Form 4s are code F, tax withholding; the only later Form 4, filed 23 November, is another executive's 10b5-1 sale, and nothing has been filed since). Recheck his record whenever the claim comes up. Verified against Noto's EDGAR insider transaction page · 2026-11-18",
+          "html": "<p><strong>&quot;Noto keeps buying.&quot;</strong> The sub, and outside posters, cite CEO Anthony Noto's purchases as a vote of confidence. His 2026 open-market purchases were 56,000 shares on 2 March, 28,900 on 17 March, 15,878 on 8 May, 15,545 on 11 May and 13,888 on 16 June. Since then his Form 4s show only RSU vesting and shares withheld for tax, as of 8 December 2026 (the two 18 November Form 4s are code F, tax withholding; the only later Form 4, filed 23 November, is another executive's 10b5-1 sale, and nothing has been filed since). Recheck his record whenever the claim comes up.</p>",
+          "text": "\"Noto keeps buying.\" The sub, and outside posters, cite CEO Anthony Noto's purchases as a vote of confidence. His 2026 open-market purchases were 56,000 shares on 2 March, 28,900 on 17 March, 15,878 on 8 May, 15,545 on 11 May and 13,888 on 16 June. Since then his Form 4s show only RSU vesting and shares withheld for tax, as of 8 December 2026 (the two 18 November Form 4s are code F, tax withholding; the only later Form 4, filed 23 November, is another executive's 10b5-1 sale, and nothing has been filed since). Recheck his record whenever the claim comes up. Verified against Noto's EDGAR insider transaction page · 2026-11-18",
           "status": "verified",
           "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.sec.gov/cgi-bin/own-disp?action=getowner&amp;CIK=0001613438\" target=\"_blank\" rel=\"noopener noreferrer\">Noto's EDGAR insider transaction page</a> · 2026-11-18</p>",
           "updated": "2026-11-18",
