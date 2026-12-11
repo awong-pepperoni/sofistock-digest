@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-11",
   "meta": {
     "feed": "sofistock",
     "title": "SoFi Stock Digest",
@@ -20,6 +20,165 @@
     "source_note": "from Reddit's hot threads"
   },
   "digests": [
+    {
+      "date": "2026-12-11",
+      "title": "SoFi stock digest",
+      "intro_html": "<p>A thin run: the only new posts on hot were the 9, 10 and 11 December daily chats. The Fed raised rates on 9 December, the stock fell 5.10% on 10 December, and members spent the chats arguing about whether SoFi's 2027 guide already allows for more hikes. A member's post of two analyst upgrades on 10 December is only half confirmed. EDGAR shows nothing filed since 23 November. No story qualified for Must know: there were no results, guidance changes, SoFi filings or company announcements in the window.</p>",
+      "sections": [
+        {
+          "heading": "Company news and filings",
+          "category": "news",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>The Fed raised its target range by a quarter point, to 4 to 4-1/4 percent, on 9 December, and members tied the next day's fall to projected hikes in 2027.</strong>",
+              "html": "<p><strong>The Fed raised its target range by a quarter point, to 4 to 4-1/4 percent, on 9 December, and members tied the next day's fall to projected hikes in 2027.</strong> The FOMC statement says the Committee &quot;decided to raise the target range for the federal funds rate by 1/4 percentage point&quot;, on a 12-0 vote. In the <a href=\"https://www.reddit.com/r/sofistock/comments/1ygkrqt/\" target=\"_blank\" rel=\"noopener noreferrer\">9 December chat</a> one member asked &quot;Wasn't the rate hike priced in?&quot; and another replied &quot;I think it's the two hikes in 2027 the market is selling&quot;, adding sarcastically that they wished Noto had made clear how many hikes were in the 2027 guide. Another wrote &quot;Big swings after Warsh started talking&quot;. In the <a href=\"https://www.reddit.com/r/sofistock/comments/1yi65cm/\" target=\"_blank\" rel=\"noopener noreferrer\">11 December chat</a> a member wrote &quot;im glad Noto hedged for 4 rate hikes past september&quot;. The Q3 release states no rate assumption (see the tracker), so none of the hike counts members attach to the guide was confirmed. A stockanalysis.com news summary, found by search and not opened, says the Fed projects two more hikes in 2027.</p>",
+              "text": "The Fed raised its target range by a quarter point, to 4 to 4-1/4 percent, on 9 December, and members tied the next day's fall to projected hikes in 2027. The FOMC statement says the Committee \"decided to raise the target range for the federal funds rate by 1/4 percentage point\", on a 12-0 vote. In the 9 December chat one member asked \"Wasn't the rate hike priced in?\" and another replied \"I think it's the two hikes in 2027 the market is selling\", adding sarcastically that they wished Noto had made clear how many hikes were in the 2027 guide. Another wrote \"Big swings after Warsh started talking\". In the 11 December chat a member wrote \"im glad Noto hedged for 4 rate hikes past september\". The Q3 release states no rate assumption (see the tracker), so none of the hike counts members attach to the guide was confirmed. A stockanalysis.com news summary, found by search and not opened, says the Fed projects two more hikes in 2027. the decision and vote are Verified against the Fed's 9 December statement ; the 2027 projection is Reported, from a search summary ; the hike counts in SoFi's guide are Unconfirmed",
+              "status": "verified",
+              "status_html": "<p>the decision and vote are <strong>Verified</strong> against <a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the Fed's 9 December statement</a>; the 2027 projection is Reported, from <a href=\"https://stockanalysis.com/news/fed-raises-rates-december-2026/\" target=\"_blank\" rel=\"noopener noreferrer\">a search summary</a>; the hike counts in SoFi's guide are <strong>Unconfirmed</strong></p>",
+              "updated": null,
+              "sources": [
+                "r/sofistock",
+                "Federal Reserve",
+                "stockanalysis.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A member posted that Morgan Stanley upgraded SoFi to Equal-Weight and Bank of America to &quot;neutral&quot; from &quot;underperform&quot;, both with a $15.50 target.</strong>",
+              "html": "<p><strong>A member posted that Morgan Stanley upgraded SoFi to Equal-Weight and Bank of America to &quot;neutral&quot; from &quot;underperform&quot;, both with a $15.50 target.</strong> It was posted in the <a href=\"https://www.reddit.com/r/sofistock/comments/1yhdevp/\" target=\"_blank\" rel=\"noopener noreferrer\">10 December chat</a>, where the top reply was &quot;Down 3 percent on an upgrade is insanity&quot; and another answered &quot;It would have down -10% without upgrade&quot;. stockanalysis.com's forecast page lists Bank of America (Mihir Bhatia) as &quot;Upgrades&quot; to Hold on 10 December, but with the target cut to $16 from $17, not $15.50. It does not list Morgan Stanley, and a web search found no December Morgan Stanley note; the only Equal-Weight upgrade it surfaced was from October 2023. The same page also lists a &quot;Bank of China&quot; upgrade to Hold at $16 on 10 December with an unknown analyst, which was not checked further.</p>",
+              "text": "A member posted that Morgan Stanley upgraded SoFi to Equal-Weight and Bank of America to \"neutral\" from \"underperform\", both with a $15.50 target. It was posted in the 10 December chat , where the top reply was \"Down 3 percent on an upgrade is insanity\" and another answered \"It would have down -10% without upgrade\". stockanalysis.com's forecast page lists Bank of America (Mihir Bhatia) as \"Upgrades\" to Hold on 10 December, but with the target cut to $16 from $17, not $15.50. It does not list Morgan Stanley, and a web search found no December Morgan Stanley note; the only Equal-Weight upgrade it surfaced was from October 2023. The same page also lists a \"Bank of China\" upgrade to Hold at $16 on 10 December with an unknown analyst, which was not checked further. the Bank of America upgrade is Reported, per stockanalysis.com's SOFI forecast page , last updated 10 December, with a different target from the post's; the Morgan Stanley upgrade and both $15.50 targets are Unconfirmed ; neither note is public",
+              "status": "reported",
+              "status_html": "<p>the Bank of America upgrade is Reported, per <a href=\"https://stockanalysis.com/stocks/sofi/forecast/\" target=\"_blank\" rel=\"noopener noreferrer\">stockanalysis.com's SOFI forecast page</a>, last updated 10 December, with a different target from the post's; the Morgan Stanley upgrade and both $15.50 targets are <strong>Unconfirmed</strong>; neither note is public</p>",
+              "updated": null,
+              "sources": [
+                "r/sofistock",
+                "stockanalysis.com"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Fundamentals and valuation",
+          "category": "valuation",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>SOFI closed at $13.08 on 8 December (up 3.07%) and $13.33 on 9 December (up 1.91%), then fell 5.10% to $12.65 on 10 December after trading between $12.57 and $13.52.</strong>",
+              "html": "<p><strong>SOFI closed at $13.08 on 8 December (up 3.07%) and $13.33 on 9 December (up 1.91%), then fell 5.10% to $12.65 on 10 December after trading between $12.57 and $13.52.</strong> It was at $12.71, up 0.47%, at 10:07 a.m. Eastern on 11 December. In the <a href=\"https://www.reddit.com/r/sofistock/comments/1yhdevp/\" target=\"_blank\" rel=\"noopener noreferrer\">10 December chat</a> members wrote &quot;Fake a mini breakout then... That was a nice rug pull there&quot; and &quot;Santa rally hopes are dead&quot;.</p>",
+              "text": "SOFI closed at $13.08 on 8 December (up 3.07%) and $13.33 on 9 December (up 1.91%), then fell 5.10% to $12.65 on 10 December after trading between $12.57 and $13.52. It was at $12.71, up 0.47%, at 10:07 a.m. Eastern on 11 December. In the 10 December chat members wrote \"Fake a mini breakout then... That was a nice rug pull there\" and \"Santa rally hopes are dead\". Verified against stockanalysis.com's SOFI price history , last updated 11 December",
+              "status": "verified",
+              "status_html": "<p><strong>Verified</strong> against <a href=\"https://stockanalysis.com/stocks/sofi/history/\" target=\"_blank\" rel=\"noopener noreferrer\">stockanalysis.com's SOFI price history</a>, last updated 11 December</p>",
+              "updated": null,
+              "sources": [
+                "r/sofistock",
+                "stockanalysis.com"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A member puts SoFi's &quot;Fair price&quot; at &quot;around 25-28 if they execute 2027 as guided&quot;, on a &quot;2027 foward PE : 14.5x&quot;.</strong>",
+              "html": "<p><strong>A member puts SoFi's &quot;Fair price&quot; at &quot;around 25-28 if they execute 2027 as guided&quot;, on a &quot;2027 foward PE : 14.5x&quot;.</strong> In the <a href=\"https://www.reddit.com/r/sofistock/comments/1yi65cm/\" target=\"_blank\" rel=\"noopener noreferrer\">11 December chat</a> they also wrote that they believe Noto &quot;already said they won't need to dilute to raise capital (pretty sure of that)&quot; and that ROE should improve without dilution. A reply argued the 2025 share sales &quot;look even more genius now&quot;, since tangible book value would otherwise be lower. No one cited a source for the no-dilution statement, and none was looked up this run.</p>",
+              "text": "A member puts SoFi's \"Fair price\" at \"around 25-28 if they execute 2027 as guided\", on a \"2027 foward PE : 14.5x\". In the 11 December chat they also wrote that they believe Noto \"already said they won't need to dilute to raise capital (pretty sure of that)\" and that ROE should improve without dilution. A reply argued the 2025 share sales \"look even more genius now\", since tangible book value would otherwise be lower. No one cited a source for the no-dilution statement, and none was looked up this run. Single source · figures are as posted; not independently computed",
+              "status": "single-source",
+              "status_html": "<p>Single source · figures are as posted; not independently computed</p>",
+              "updated": null,
+              "sources": [
+                "r/sofistock"
+              ],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Community sentiment",
+          "category": "sentiment",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>The chats split again between despair and buying.</strong>",
+              "html": "<p><strong>The chats split again between despair and buying.</strong> The 10 December chat has &quot;Everyday is so bad lol&quot;, &quot;I'm tired boys&quot; and &quot;We are never seeing $16 again&quot;, repeated in the 11 December chat, against &quot;This the bottom 100%&quot; and &quot;Still buying on margin at these levels&quot;. One member in the 11 December chat says portfolio managers are looking at banks again because they &quot;see the end of hikes coming in 2027 potentially&quot;; that is one member's impression with no source. A member in the 9 December chat hoped for S&amp;P 500 inclusion and &quot;$25 when new year rolls around&quot;; replies said it was &quot;a ways away&quot; and &quot;2028-2029 maybe&quot;.</p>",
+              "text": "The chats split again between despair and buying. The 10 December chat has \"Everyday is so bad lol\", \"I'm tired boys\" and \"We are never seeing $16 again\", repeated in the 11 December chat, against \"This the bottom 100%\" and \"Still buying on margin at these levels\". One member in the 11 December chat says portfolio managers are looking at banks again because they \"see the end of hikes coming in 2027 potentially\"; that is one member's impression with no source. A member in the 9 December chat hoped for S&P 500 inclusion and \"$25 when new year rolls around\"; replies said it was \"a ways away\" and \"2028-2029 maybe\".",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>A member in the 10 December chat pointed to a YouTuber who named SoFi among four stocks he would &quot;never sell&quot;.</strong>",
+              "html": "<p><strong>A member in the 10 December chat pointed to a YouTuber who named SoFi among four stocks he would &quot;never sell&quot;.</strong> The video was not opened, and it adds no information about the company.</p>",
+              "text": "A member in the 10 December chat pointed to a YouTuber who named SoFi among four stocks he would \"never sell\". The video was not opened, and it adds no information about the company.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>The countdown comment reads &quot;49 days until Q4 earnings&quot; on 9 December, &quot;48&quot; on 10 December and &quot;47&quot; on 11 December.</strong>",
+              "html": "<p><strong>The countdown comment reads &quot;49 days until Q4 earnings&quot; on 9 December, &quot;48&quot; on 10 December and &quot;47&quot; on 11 December.</strong> SoFi has still not announced the date.</p>",
+              "text": "The countdown comment reads \"49 days until Q4 earnings\" on 9 December, \"48\" on 10 December and \"47\" on 11 December. SoFi has still not announced the date.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        },
+        {
+          "heading": "Coverage check",
+          "category": "coverage",
+          "lead_html": null,
+          "items": [
+            {
+              "headline": "<strong>Read:</strong> sofistock (the saved hot list holds 25 posts, though the scan report says 6; the 9, 10 and 11 December chats were fetched).",
+              "html": "<p><strong>Read:</strong> sofistock (the saved hot list holds 25 posts, though the scan report says 6; the 9, 10 and 11 December chats were fetched). Everything else on hot, from the 20 November to 8 December chats to the bear-case, 2027 forecast, GTA VI, &quot;HODL tight&quot;, &quot;Not my first Rodeo&quot; and credit card cap posts, was covered in earlier entries. <strong>Sources checked:</strong> SoFi's SEC filings, through the <a href=\"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001818874&amp;type=&amp;dateb=&amp;owner=include&amp;count=40\" target=\"_blank\" rel=\"noopener noreferrer\">EDGAR browse page</a>, read with WebFetch; the newest filing is still the 23 November Form 4. SoFi's investor news page was not fetched, since it has returned an empty &quot;Loading&quot; template in the last seven runs; a web search was used in its place and found no SoFi announcement dated December 2026.</p>",
+              "text": "Read: sofistock (the saved hot list holds 25 posts, though the scan report says 6; the 9, 10 and 11 December chats were fetched). Everything else on hot, from the 20 November to 8 December chats to the bear-case, 2027 forecast, GTA VI, \"HODL tight\", \"Not my first Rodeo\" and credit card cap posts, was covered in earlier entries. Sources checked: SoFi's SEC filings, through the EDGAR browse page , read with WebFetch; the newest filing is still the 23 November Form 4. SoFi's investor news page was not fetched, since it has returned an empty \"Loading\" template in the last seven runs; a web search was used in its place and found no SoFi announcement dated December 2026.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [
+                "SEC filing"
+              ],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Announced, not discussed:</strong> none.",
+              "html": "<p><strong>Announced, not discussed:</strong> none.</p>",
+              "text": "Announced, not discussed: none.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            },
+            {
+              "headline": "<strong>Flagged terms set aside:</strong> none; the scan flagged no unfamiliar recurring terms this run.",
+              "html": "<p><strong>Flagged terms set aside:</strong> none; the scan flagged no unfamiliar recurring terms this run.</p>",
+              "text": "Flagged terms set aside: none; the scan flagged no unfamiliar recurring terms this run.",
+              "status": null,
+              "status_html": null,
+              "updated": null,
+              "sources": [],
+              "due": null,
+              "due_label": null
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "title": "SoFi stock digest",
@@ -3304,13 +3463,14 @@
         },
         {
           "headline": "<strong>2027 outlook, first given 27 October 2026:</strong> adjusted net revenue of about $6.4 billion, adjusted EBITDA of about $2.24 billion, adjusted net income of about $1.28 billion and adjust…",
-          "html": "<p><strong>2027 outlook, first given 27 October 2026:</strong> adjusted net revenue of about $6.4 billion, adjusted EBITDA of about $2.24 billion, adjusted net income of about $1.28 billion and adjusted EPS of about 90 cents. Consensus before the print was 82 cents, per a TheFly headline. The release states no rate assumption, although members say the guide allows for one or two rate hikes.</p>",
-          "text": "2027 outlook, first given 27 October 2026: adjusted net revenue of about $6.4 billion, adjusted EBITDA of about $2.24 billion, adjusted net income of about $1.28 billion and adjusted EPS of about 90 cents. Consensus before the print was 82 cents, per a TheFly headline. The release states no rate assumption, although members say the guide allows for one or two rate hikes. Verified against the Q3 2026 release ; the consensus is Reported · 2026-10-29",
+          "html": "<p><strong>2027 outlook, first given 27 October 2026:</strong> adjusted net revenue of about $6.4 billion, adjusted EBITDA of about $2.24 billion, adjusted net income of about $1.28 billion and adjusted EPS of about 90 cents. Consensus before the print was 82 cents, per a TheFly headline. The release states no rate assumption, although members say the guide allows for one or two rate hikes (on 11 December one said &quot;4 rate hikes past september&quot;). The Fed raised its target range to 4 to 4-1/4 percent on 9 December 2026, and a news summary says it projects two more hikes in 2027; the sub argues whether the guide already covers them.</p>",
+          "text": "2027 outlook, first given 27 October 2026: adjusted net revenue of about $6.4 billion, adjusted EBITDA of about $2.24 billion, adjusted net income of about $1.28 billion and adjusted EPS of about 90 cents. Consensus before the print was 82 cents, per a TheFly headline. The release states no rate assumption, although members say the guide allows for one or two rate hikes (on 11 December one said \"4 rate hikes past september\"). The Fed raised its target range to 4 to 4-1/4 percent on 9 December 2026, and a news summary says it projects two more hikes in 2027; the sub argues whether the guide already covers them. Verified against the Q3 2026 release and the Fed's 9 December statement ; the consensus and the 2027 rate projection are Reported; the hike counts members attach to the guide are Unconfirmed · 2026-12-11",
           "status": "verified",
-          "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.sec.gov/Archives/edgar/data/1818874/000181887426000065/a2026q3earningsrelease.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the Q3 2026 release</a>; the consensus is Reported · 2026-10-29</p>",
-          "updated": "2026-10-29",
+          "status_html": "<p><strong>Verified</strong> against <a href=\"https://www.sec.gov/Archives/edgar/data/1818874/000181887426000065/a2026q3earningsrelease.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the Q3 2026 release</a> and <a href=\"https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm\" target=\"_blank\" rel=\"noopener noreferrer\">the Fed's 9 December statement</a>; the consensus and the 2027 rate projection are Reported; the hike counts members attach to the guide are <strong>Unconfirmed</strong> · 2026-12-11</p>",
+          "updated": "2026-12-11",
           "sources": [
-            "SEC filing"
+            "SEC filing",
+            "Federal Reserve"
           ],
           "due": null,
           "due_label": null
@@ -3330,11 +3490,11 @@
         },
         {
           "headline": "<strong>Sell-side targets after Q3, all raised: StoneX $27 (Buy), Scotiabank $26 (Sector Outperform), UBS $22 (Neutral), Monness Crespi $22 (Buy, initiated at $20 on or about 26 October), Goldman Sachs $18, TD Cowen $18, Wells Fargo $18, KBW $16 (Underperform). Truist stays at $16, cut two days before the print.</strong>",
-          "html": "<p><strong>Sell-side targets after Q3, all raised: StoneX $27 (Buy), Scotiabank $26 (Sector Outperform), UBS $22 (Neutral), Monness Crespi $22 (Buy, initiated at $20 on or about 26 October), Goldman Sachs $18, TD Cowen $18, Wells Fargo $18, KBW $16 (Underperform). Truist stays at $16, cut two days before the print.</strong> Members put Citi at $30. On 3 November two members posted that Truist raised to $17 from $16; no secondary coverage of that note was found. Since then: UBS kept Hold at $22 on 30 November; Rothschild &amp; Co Redburn is listed at Hold with a $16 target on 1 December (a member's moomoo headline called it an initiation, stockanalysis.com calls it &quot;Maintains&quot;); and Goldman Sachs kept Hold and cut to $16 from $18 on 3 December. Kept as a record of what was published, not as a forecast. The sub reads bearish targets as price floors, which they are not.</p>",
-          "text": "Sell-side targets after Q3, all raised: StoneX $27 (Buy), Scotiabank $26 (Sector Outperform), UBS $22 (Neutral), Monness Crespi $22 (Buy, initiated at $20 on or about 26 October), Goldman Sachs $18, TD Cowen $18, Wells Fargo $18, KBW $16 (Underperform). Truist stays at $16, cut two days before the print. Members put Citi at $30. On 3 November two members posted that Truist raised to $17 from $16; no secondary coverage of that note was found. Since then: UBS kept Hold at $22 on 30 November; Rothschild & Co Redburn is listed at Hold with a $16 target on 1 December (a member's moomoo headline called it an initiation, stockanalysis.com calls it \"Maintains\"); and Goldman Sachs kept Hold and cut to $16 from $18 on 3 December. Kept as a record of what was published, not as a forecast. The sub reads bearish targets as price floors, which they are not. Reported · TheFly headlines on stockanalysis.com and its forecast page ; StoneX's and KBW's pre-print calls Verified against CNBC and StreetInsider; Citi's $30 is Single source; Truist's reported $17 is Unconfirmed ; none of the notes is public · 2026-12-05",
+          "html": "<p><strong>Sell-side targets after Q3, all raised: StoneX $27 (Buy), Scotiabank $26 (Sector Outperform), UBS $22 (Neutral), Monness Crespi $22 (Buy, initiated at $20 on or about 26 October), Goldman Sachs $18, TD Cowen $18, Wells Fargo $18, KBW $16 (Underperform). Truist stays at $16, cut two days before the print.</strong> Members put Citi at $30. On 3 November two members posted that Truist raised to $17 from $16; no secondary coverage of that note was found. Since then: UBS kept Hold at $22 on 30 November; Rothschild &amp; Co Redburn is listed at Hold with a $16 target on 1 December (a member's moomoo headline called it an initiation, stockanalysis.com calls it &quot;Maintains&quot;); Goldman Sachs kept Hold and cut to $16 from $18 on 3 December; and Bank of America is listed as upgrading to Hold on 10 December, with its target cut to $16 from $17. A member posted the same day that Morgan Stanley upgraded to Equal-Weight and that both banks set $15.50; neither the Morgan Stanley note nor the $15.50 figure was found. Kept as a record of what was published, not as a forecast. The sub reads bearish targets as price floors, which they are not.</p>",
+          "text": "Sell-side targets after Q3, all raised: StoneX $27 (Buy), Scotiabank $26 (Sector Outperform), UBS $22 (Neutral), Monness Crespi $22 (Buy, initiated at $20 on or about 26 October), Goldman Sachs $18, TD Cowen $18, Wells Fargo $18, KBW $16 (Underperform). Truist stays at $16, cut two days before the print. Members put Citi at $30. On 3 November two members posted that Truist raised to $17 from $16; no secondary coverage of that note was found. Since then: UBS kept Hold at $22 on 30 November; Rothschild & Co Redburn is listed at Hold with a $16 target on 1 December (a member's moomoo headline called it an initiation, stockanalysis.com calls it \"Maintains\"); Goldman Sachs kept Hold and cut to $16 from $18 on 3 December; and Bank of America is listed as upgrading to Hold on 10 December, with its target cut to $16 from $17. A member posted the same day that Morgan Stanley upgraded to Equal-Weight and that both banks set $15.50; neither the Morgan Stanley note nor the $15.50 figure was found. Kept as a record of what was published, not as a forecast. The sub reads bearish targets as price floors, which they are not. Reported · TheFly headlines on stockanalysis.com and its forecast page ; StoneX's and KBW's pre-print calls Verified against CNBC and StreetInsider; Citi's $30 is Single source; Truist's reported $17, Morgan Stanley's reported upgrade and the $15.50 targets are Unconfirmed ; none of the notes is public · 2026-12-11",
           "status": "reported",
-          "status_html": "<p>Reported · TheFly headlines on <a href=\"https://stockanalysis.com/stocks/sofi/\" target=\"_blank\" rel=\"noopener noreferrer\">stockanalysis.com</a> and its <a href=\"https://stockanalysis.com/stocks/sofi/forecast/\" target=\"_blank\" rel=\"noopener noreferrer\">forecast page</a>; StoneX's and KBW's pre-print calls <strong>Verified</strong> against <a href=\"https://www.cnbc.com/2026/10/13/sofi-stock-stonex-buy-rating.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC</a> and StreetInsider; Citi's $30 is Single source; Truist's reported $17 is <strong>Unconfirmed</strong>; none of the notes is public · 2026-12-05</p>",
-          "updated": "2026-12-05",
+          "status_html": "<p>Reported · TheFly headlines on <a href=\"https://stockanalysis.com/stocks/sofi/\" target=\"_blank\" rel=\"noopener noreferrer\">stockanalysis.com</a> and its <a href=\"https://stockanalysis.com/stocks/sofi/forecast/\" target=\"_blank\" rel=\"noopener noreferrer\">forecast page</a>; StoneX's and KBW's pre-print calls <strong>Verified</strong> against <a href=\"https://www.cnbc.com/2026/10/13/sofi-stock-stonex-buy-rating.html\" target=\"_blank\" rel=\"noopener noreferrer\">CNBC</a> and StreetInsider; Citi's $30 is Single source; Truist's reported $17, Morgan Stanley's reported upgrade and the $15.50 targets are <strong>Unconfirmed</strong>; none of the notes is public · 2026-12-11</p>",
+          "updated": "2026-12-11",
           "sources": [
             "stockanalysis.com",
             "CNBC"
